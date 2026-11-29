@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-11-28T10:40:33.427024+00:00",
+  "updated_at": "2026-11-29T10:43:58.726488+00:00",
   "items": [
+    {
+      "title": "Frontier AI Models Ranked: Claude Opus 5 Scores 63 - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUDBzTUJUeTNoX2xpR3NfNnpoQlNHQjlEM2otY1BlZHN2bFVEQ2t3TnhvdkVxZkpDSVVnVDAtdWpiVHNjLTdpT1ZkdDJFamx1OS1VMDc5S2ZUV2dKVWpJZkNvUmhUdG4yUlNIWVpKWFZ2VW9lZlJkYmpuU3NSd1MtbHRnZnpacmxPYmNQQmlR?oc=5",
+      "desc": "Frontier AI Models Ranked: Claude Opus 5 Scores 63 shattered.io",
+      "date": "2026-11-29T09:59:52+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "11 best no-code AI agent builders to automate your workflows - Hostinger",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83MnhxbmpGclQ5ZnVQWGFkUkd4WUJtUWdjcWtrWXI3S2dlV1JFWGphc3ZURno4UE9Bd256UmJ0UmJkbWdmQnB1aFpFY29YdVdvQWJ5czBjZVBaZ1hScnpJZGo2eUZxQmlXS2poV2JRZnBodw?oc=5",
+      "desc": "11 best no-code AI agent builders to automate your workflows Hostinger",
+      "date": "2026-11-27T17:37:39+00:00",
+      "source": "AI agents & coding"
+    },
     {
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "link": "https://huggingface.co/blog/video-trainium3",
@@ -65,17 +79,17 @@
       "source": "GitHub Blog"
     },
     {
+      "title": "The Roadmap to Becoming an AI Security Engineer in 2027 - KDnuggets",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWxzZWctQlAtS2VYRExoZjFjNWhiRHllUDJIS0V4ZHdod0pycEpjQVMydS1oYTlnTXRqSHQzcDVhRTZoSFpZcThaR0N5WkRUbkhPQXU5M255aTZZRmdYdWlVMzA2TkdwWnRrQnpBUjBqdUNhQy1ZNXRuN3VrNVFfc19RYUxOVHJF?oc=5",
+      "desc": "The Roadmap to Becoming an AI Security Engineer in 2027 KDnuggets",
+      "date": "2026-11-25T14:36:52+00:00",
+      "source": "AI agents & coding"
+    },
+    {
       "title": "JetBrains finds agents may cheat with open source - The Register",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWRpX3ZkNllvUU5CcFVYTjNPNmFJelItZzMtZUp3Mk80amJTYzNzREdwNE8zWjVTZVlXWGh3R2EyWVNMcnRETGIzZE50M1NLZHhuS0huLUJXb0FKaDhfWXduZTBjejl4QWxuaXdENzU1aUw5M0QyVnIyaE5tN293bDM1ZHdSN2FrdTU0a091b213ZDFaYWFCblRmQlV5ZUhwekZ4UnBn?oc=5",
       "desc": "JetBrains finds agents may cheat with open source The Register",
       "date": "2026-11-25T14:07:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "Best AI Courses (2026): Udemy Online AI, LLM and AI Agent Courses Reviewed by Expert Consumers - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNzloUmpweGxnZm9XbHhjaEpsdXp1ZzNKQVRzbnJtWFg1QUNpeDVMRXM0YUNzV3B2TmRDSmZJT3Fuak5hRFhhbW5wR3ZReXoxZC1lSlZld0ltTHEwcV82ZlB5VUdHQ1BsYTVFMzJ0WWYzMDBaOUNpWW9lb1prT0dnYzFJNmJEajRWOHJaNDAyX1lpYUQz?oc=5",
-      "desc": "Best AI Courses (2026): Udemy Online AI, LLM and AI Agent Courses Reviewed by Expert Consumers Yahoo Finance",
-      "date": "2026-11-25T11:20:00+00:00",
       "source": "AI agents & coding"
     },
     {
@@ -84,13 +98,6 @@
       "desc": "",
       "date": "2026-11-25T10:22:09+00:00",
       "source": "Hugging Face"
-    },
-    {
-      "title": "Why AI Memory Isn't the Same as a Second Brain - HackerNoon",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmWHhOemFOd2JoTkhTN29ZLV9Va0FQOW5RcURUNkJmV1k1bjl4Y3JsRUFXWV9GN29WQk1TSzJWc0swQVBuTUV2Qm0zTDhlcENZOTY4NHdmNmNNeDRsSmpMOGFqQk9OdmMwTW5tZ0pFTHAzODdnTmxV?oc=5",
-      "desc": "Why AI Memory Isn't the Same as a Second Brain HackerNoon",
-      "date": "2026-11-25T04:36:24+00:00",
-      "source": "AI agents & coding"
     },
     {
       "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
@@ -156,13 +163,6 @@
       "source": "Systems, storage & C++"
     },
     {
-      "title": "How Uber Evals 1 Million Agent Skill Invocations a Month - Uber",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ed1lTNVF4RUpSUkdSNkptbHdaOFN5cVNrMXpvZ3pWdDZUUm01cjh3VGJlVDU0aklCeTY4WWxINHJHYnk5bG5wb094TXFnNG1GMTJGRVpfRlRnR0U5cEJVMXJUckJKMTZNWTlRNG93SQ?oc=5",
-      "desc": "How Uber Evals 1 Million Agent Skill Invocations a Month Uber",
-      "date": "2026-11-24T02:06:31+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "How Intentful uses dots to make more time for growth",
       "link": "https://openai.com/business/customer-stories/intentful-dots",
       "desc": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
@@ -182,6 +182,13 @@
       "desc": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "date": "2026-11-24T00:00:00+00:00",
       "source": "OpenAI"
+    },
+    {
+      "title": "LLM Agents Serve Vendors, Not You: Harley Essay - explainx.ai",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWw0WGtJSlNNbXdzMG1DSmVvdF80cE1JWHB6RXZVT1VHbzd4cjIwM3RhZHdtTm52N1ozT2NnRWxuV242UHQyQ25hd0ZoRDktWXcxQUxfb2xzZ09icTV4bmlLYXROMmtJMEdVQUd4ZnBBWk1VaElpdDA3dnpBZlEyWmFEWGFidUJ3VDRlNW5iMmNzQXBW?oc=5",
+      "desc": "LLM Agents Serve Vendors, Not You: Harley Essay explainx.ai",
+      "date": "2026-11-24T00:00:00+00:00",
+      "source": "AI agents & coding"
     },
     {
       "title": "OpenAI and Cisco introduce Shirudo",
@@ -224,13 +231,6 @@
       "desc": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
       "date": "2026-11-22T00:00:00+00:00",
       "source": "OpenAI"
-    },
-    {
-      "title": "OpenCode and a local LLM handle the boring 80% of my coding, so Claude only gets the hard part - XDA",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZmpqNE9ydlRXRVA1TGU5OU9TZmM3UUJHNWVTU2YzbloxWVNYcUpSSnpEOXhoLVV0bVl6VUJPdTFDYnYyVW93LTh1WjJVaVN4Y1dweGVyX3ltem0yWk44TU84dUI5a0xpTndtdXVwT2VJcnZzTEpDXzFyN1o4eUVRWWxSUlI2MXl4U242bWJUNUZ4Z0ZhMGRqbWhxQVFiM21WbDhYYmQxM01BeERqTFg1ZjVoNzFmb1JENTFaQjR0R1pDZw?oc=5",
-      "desc": "OpenCode and a local LLM handle the boring 80% of my coding, so Claude only gets the hard part XDA",
-      "date": "2026-11-21T19:00:20+00:00",
-      "source": "AI agents & coding"
     },
     {
       "title": "Combatting adversarial distillation",
