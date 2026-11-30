@@ -1,18 +1,32 @@
 {
-  "updated_at": "2026-11-29T10:43:58.726488+00:00",
+  "updated_at": "2026-11-30T11:57:51.651536+00:00",
   "items": [
     {
-      "title": "Frontier AI Models Ranked: Claude Opus 5 Scores 63 - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUDBzTUJUeTNoX2xpR3NfNnpoQlNHQjlEM2otY1BlZHN2bFVEQ2t3TnhvdkVxZkpDSVVnVDAtdWpiVHNjLTdpT1ZkdDJFamx1OS1VMDc5S2ZUV2dKVWpJZkNvUmhUdG4yUlNIWVpKWFZ2VW9lZlJkYmpuU3NSd1MtbHRnZnpacmxPYmNQQmlR?oc=5",
-      "desc": "Frontier AI Models Ranked: Claude Opus 5 Scores 63 shattered.io",
-      "date": "2026-11-29T09:59:52+00:00",
+      "title": "Edge AI in wonderland",
+      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "desc": "",
+      "date": "2026-11-30T11:16:32+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Open Source LLM Rankings Split: 4 Labs, 1M Context [2026] - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWhPNE1jWGFLbVBWdEtfR0I1NW96clo3ZllDUnd1cDdSZ293QzdEVS1tVHN0MHh0YXUxcnBzZ2pkbVRWeVFIX2x2aHR4VGo2MVZwc1F0YVlJdnlQNU92a1FxTk53dVpZN2hlYWFJOVZrQ0h4dFg2emNiT0VNOXd6ZWtVOVZfLXJRaG1MSVVRYw?oc=5",
+      "desc": "Open Source LLM Rankings Split: 4 Labs, 1M Context [2026] shattered.io",
+      "date": "2026-11-28T08:00:00+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "anvi'o ARCHITECTURE.md: LLMs Cannot Commit or Push - explainx.ai",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQk5HMHRvczhuWFd1NWRUSTI5WE03eDJyTzI2WGxRekROSE5udmRraDVtb0tkazdsenhEMGJmeDdHSHNjNHN6REZvMmMxZGlqODkxNEplakt1enhuX3RXR0pqRGVzeWs3T0JLNVdYMTlaVGQzQmZHUmt0bFdGeC1sTTlhT0Y0WXp4UnN6ejZaSTdLUQ?oc=5",
+      "desc": "anvi'o ARCHITECTURE.md: LLMs Cannot Commit or Push explainx.ai",
+      "date": "2026-11-28T00:00:00+00:00",
       "source": "AI agents & coding"
     },
     {
       "title": "11 best no-code AI agent builders to automate your workflows - Hostinger",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83MnhxbmpGclQ5ZnVQWGFkUkd4WUJtUWdjcWtrWXI3S2dlV1JFWGphc3ZURno4UE9Bd256UmJ0UmJkbWdmQnB1aFpFY29YdVdvQWJ5czBjZVBaZ1hScnpJZGo2eUZxQmlXS2poV2JRZnBodw?oc=5",
       "desc": "11 best no-code AI agent builders to automate your workflows Hostinger",
-      "date": "2026-11-27T17:37:39+00:00",
+      "date": "2026-11-27T08:00:00+00:00",
       "source": "AI agents & coding"
     },
     {
@@ -51,13 +65,6 @@
       "source": "Hugging Face"
     },
     {
-      "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse - Microsoft",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVzh4enZzVDh3MXNzbnkzNUxyYWZTUkItNmtxbS0xQlNqNERIYVNvYlU5U2ViSmgza2JIbXJDclBWamczdDVNNnBuc25NMWVhQUNNMUFYbFhNTTFiVy1DcTl4X2M0dnJvbE8xajQ5bld5VjF2UTRqcDZxQUFyWEcyZW9TQmhsSi1naDBlU3doX2l6dEpuSGV1Q0lFSEVucEY2RFlHdVhKcnZsd0NPaWo0S1pBeW5NQk56bFFxWHVGbFU3ZlQ5QWoyLUZjT2I?oc=5",
-      "desc": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse Microsoft",
-      "date": "2026-11-25T18:09:06+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "Art of play in the age of AI",
       "link": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
       "desc": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
@@ -79,13 +86,6 @@
       "source": "GitHub Blog"
     },
     {
-      "title": "The Roadmap to Becoming an AI Security Engineer in 2027 - KDnuggets",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWxzZWctQlAtS2VYRExoZjFjNWhiRHllUDJIS0V4ZHdod0pycEpjQVMydS1oYTlnTXRqSHQzcDVhRTZoSFpZcThaR0N5WkRUbkhPQXU5M255aTZZRmdYdWlVMzA2TkdwWnRrQnpBUjBqdUNhQy1ZNXRuN3VrNVFfc19RYUxOVHJF?oc=5",
-      "desc": "The Roadmap to Becoming an AI Security Engineer in 2027 KDnuggets",
-      "date": "2026-11-25T14:36:52+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "JetBrains finds agents may cheat with open source - The Register",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWRpX3ZkNllvUU5CcFVYTjNPNmFJelItZzMtZUp3Mk80amJTYzNzREdwNE8zWjVTZVlXWGh3R2EyWVNMcnRETGIzZE50M1NLZHhuS0huLUJXb0FKaDhfWXduZTBjejl4QWxuaXdENzU1aUw5M0QyVnIyaE5tN293bDM1ZHdSN2FrdTU0a091b213ZDFaYWFCblRmQlV5ZUhwekZ4UnBn?oc=5",
       "desc": "JetBrains finds agents may cheat with open source The Register",
@@ -100,11 +100,25 @@
       "source": "Hugging Face"
     },
     {
+      "title": "Top 20 Sustainability AI Applications & 7 Tools - AIMultiple",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PWUtzbTctalByblIzNGhRZTZzY19maW5QSjJLU3o2MDlocE1TeG9JeXZNdXBaSTJTRGZGS3ZnWTB2STVrOU04MkY4b1hrUHBlRUE?oc=5",
+      "desc": "Top 20 Sustainability AI Applications & 7 Tools AIMultiple",
+      "date": "2026-11-25T08:00:00+00:00",
+      "source": "AI agents & coding"
+    },
+    {
       "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
       "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
       "desc": "",
       "date": "2026-11-25T00:00:00+00:00",
       "source": "Hugging Face"
+    },
+    {
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUdETW1TNzZiLWl5Z2lOUkhpRmtFMGNxY2dRVV9URkpQX3RVRGpVZGk5Q055WEY4elV1X2VHWlVCYzZTQUMydEk4YThidXZUOUh4dlBZVmpfZ21jaTZIeVRQaEFmdFN5MDNkNDhhYU5qdTJEN3ZQeGRXNG5NS215c3hxa2hFbEFjWW1DVE93UXFkdw?oc=5",
+      "desc": "GPT-6 models demonstrate intrinsic protein-design capabilities OpenAI",
+      "date": "2026-11-24T21:03:41+00:00",
+      "source": "AI agents & coding"
     },
     {
       "title": "AI is moving way too fast - Silver Bulletin",
@@ -119,13 +133,6 @@
       "desc": "The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog .",
       "date": "2026-11-24T16:00:00+00:00",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "desc": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "date": "2026-11-24T13:07:53+00:00",
-      "source": "Google DeepMind"
     },
     {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -184,25 +191,11 @@
       "source": "OpenAI"
     },
     {
-      "title": "LLM Agents Serve Vendors, Not You: Harley Essay - explainx.ai",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWw0WGtJSlNNbXdzMG1DSmVvdF80cE1JWHB6RXZVT1VHbzd4cjIwM3RhZHdtTm52N1ozT2NnRWxuV242UHQyQ25hd0ZoRDktWXcxQUxfb2xzZ09icTV4bmlLYXROMmtJMEdVQUd4ZnBBWk1VaElpdDA3dnpBZlEyWmFEWGFidUJ3VDRlNW5iMmNzQXBW?oc=5",
-      "desc": "LLM Agents Serve Vendors, Not You: Harley Essay explainx.ai",
-      "date": "2026-11-24T00:00:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "OpenAI and Cisco introduce Shirudo",
       "link": "https://openai.com/index/introducing-shirudo",
       "desc": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
       "date": "2026-11-23T21:20:00+00:00",
       "source": "OpenAI"
-    },
-    {
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "desc": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "date": "2026-11-23T16:59:40+00:00",
-      "source": "Google DeepMind"
     },
     {
       "title": "Connected intelligence for in-house legal",
@@ -247,32 +240,11 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "link": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "desc": "",
-      "date": "2026-11-20T00:00:00+00:00",
-      "source": "Hugging Face"
-    },
-    {
       "title": "The best things in open source are built together",
       "link": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
       "desc": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on The GitHub Blog .",
       "date": "2026-11-19T16:00:00+00:00",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "Introducing Gemini 4 Neon",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "desc": "",
-      "date": "2026-11-18T21:35:43+00:00",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Genie 4 is now available",
-      "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-      "desc": "",
-      "date": "2026-11-18T18:13:42+00:00",
-      "source": "Google DeepMind"
     },
     {
       "title": "Maintainers don’t need more AI bug reports. They need fixes.",
@@ -303,53 +275,11 @@
       "source": "GitHub Blog"
     },
     {
-      "title": "Introducing Gemini 4 Hydrogen",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "desc": "",
-      "date": "2026-11-12T18:00:50+00:00",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-      "desc": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-      "date": "2026-11-11T15:00:15+00:00",
-      "source": "Google DeepMind"
-    },
-    {
       "title": "Git security vulnerabilities announced",
       "link": "https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/",
       "desc": "Git is releasing updates addressing six security vulnerabilities affecting clones, reference handling, merges, binary patches, and imports. Here is what users need to know. The post Git security vulnerabilities announced appeared first on The GitHub Blog .",
       "date": "2026-11-10T18:00:00+00:00",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "Gemini 4 Carbon is now available",
-      "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "desc": "",
-      "date": "2026-11-10T16:03:47+00:00",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "desc": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-      "date": "2026-11-10T12:02:28+00:00",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Opening the datasets behind our AI weather models",
-      "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-      "desc": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-      "date": "2026-11-10T11:13:04+00:00",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-      "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-      "desc": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-      "date": "2026-11-09T19:51:47+00:00",
-      "source": "Google DeepMind"
     },
     {
       "title": "Beyond code generation: A developer’s guide to agentic engineering",
@@ -360,6 +290,10 @@
     }
   ],
   "sources_failed": [
+    {
+      "source": "Google DeepMind",
+      "error": "not well-formed (invalid token): line 1, column 0"
+    },
     {
       "source": "Microsoft AI",
       "error": "HTTP Error 410: Gone"
