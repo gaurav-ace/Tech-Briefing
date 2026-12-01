@@ -1,12 +1,138 @@
 {
-  "updated_at": "2026-11-30T11:57:51.651536+00:00",
+  "updated_at": "2026-12-01T19:38:57.885776+00:00",
   "items": [
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "desc": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "date": "2026-12-01T16:30:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "5 Free Zoomcamps From Data Pipelines to AI Agents - KDnuggets",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbV93cjc5RXV6TzlKNk5RaTU1UUdsX1E2RjZjTk9MR244a19pLV9QZ2k0MlR5b3ItY0Q0S2toT3FLdkstSXhheFJlS1ZFaGsxUFFCYThyekdVVHJmSWxIdEx6eHJmV3pqYnFNWG1uSlhDeEg3WlZkejZZc3dpRFBUOA?oc=5",
+      "desc": "5 Free Zoomcamps From Data Pipelines to AI Agents KDnuggets",
+      "date": "2026-12-01T16:23:04+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "desc": "",
+      "date": "2026-12-01T15:56:55+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "desc": "",
+      "date": "2026-12-01T15:50:26+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "7 Best Rust Packages for Building AI Agents in 2026 - KDnuggets",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUl0RG52anljcUl4ajlSb2NXeF80S0ZsWksyWkZuWUFMNEV2cVY3dzhGb3d1OW5USGxPMXJFT2gzV3Q3SkVDcXloSHluMW14VV9SLXN5SmN1bk4wTGhCcmtoQWFTaUZqX0Y0Y3N6SUotM2taQ0k4VHpwRHNUN0ljZk9Ucw?oc=5",
+      "desc": "7 Best Rust Packages for Building AI Agents in 2026 KDnuggets",
+      "date": "2026-12-01T13:07:17+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "AI agents now hunt leaked GitHub secrets faster than teams can revoke them - Help Net Security",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTW1FMTBsMFNIeHpDVkMzNVJaRS1CSDBkYVRBLWRBaXh6YWhSS2MtalhwbVc0N0RzOXZoU1pVMGpqX1k2VUxuT2NfZi1XbDFqT2lhNUxoSGVEekhWWlNRY1ZXdG5KRU5NMTQ2NHZ0dDRqRWprRnZSdE01cGlsczZoNWNjR2FwWUFBbmtoWXdB?oc=5",
+      "desc": "AI agents now hunt leaked GitHub secrets faster than teams can revoke them Help Net Security",
+      "date": "2026-12-01T06:30:17+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "desc": "",
+      "date": "2026-11-30T22:15:02+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Obot Adds a Unified LLM Gateway and Governed Claude Code Environments to Its Open-Source AI Control Plane - The Journal News | lohud.com",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLWJqcTVyQy1UbjJtdTZnbkJ5R2tSY1E0ZGxBSGUxQmpkeHlhZjVYcXQxYUdfdmU1M3FsTTB2b2JLWER5QnZpTFJabGRBRjFOVllFWnVrMVdQYTR3bzNUMVZoeXVvZGplcWxYbXlPRS1qcHdybkxiWVV6azFPeldsVkt5aXAycTFuRzBYVEN6WXpjbFZXZTZiOWNfZWpORUF5VWxSN09pb0FUYkFmTEpuWGxBdTVodzllSjlSek4wVEp6Z1VEYWFSMTZuamI3QjNET0pXbWhEdnRBUG9NSWFYRnRXM0tCQ2pZeXBv?oc=5",
+      "desc": "Obot Adds a Unified LLM Gateway and Governed Claude Code Environments to Its Open-Source AI Control Plane The Journal News | lohud.com",
+      "date": "2026-11-30T19:50:24+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI | Amazon Web Services - Amazon Web Services",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3VoREZsRklISVpZSDJGanZuR1E3TFNTT0dXR2RYZkphckViMk1NbjgxUVRGN2lWeUlNSnNxTXZPWDBzdENXNGZadmVka20zclAzTFQ4WF8tUUdXdVNrVW9IcFZQUXdLN0xyUVhYM2dhUTdQdTNwMl9iSVVfcFFfY1hpSkpqTC1NZDZtZDZXalo5cElPaW9pT01CNnEwRnRTcnZWT3dvcTFONDZxek5VZng1NWM3MEJNbGtOb2p2dW4?oc=5",
+      "desc": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI | Amazon Web Services Amazon Web Services",
+      "date": "2026-11-30T18:55:54+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "desc": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+      "date": "2026-11-30T17:30:00+00:00",
+      "source": "GitHub Blog"
+    },
+    {
+      "title": "Open-Source AI Coding Assistant: 5 Tools Compared - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3pvRExUMVp3TWFfM0V4V0EwZlpLa2dNMEFsanphNi1DUkZFNzkxNW5PR2pTZTRxSzlKZjNmd1pZUVFYdnJLbnYtbmZ3SDAyNjlpMVR1N1M2dl9ud3R2SHU4VW43VXkyZjNQWHQ5cU1ENGk4SHhRb3ZybnZCN3ZEbkpKZUE3Zl96Smh1SmVKeXRFYnN6THhaZFh3?oc=5",
+      "desc": "Open-Source AI Coding Assistant: 5 Tools Compared shattered.io",
+      "date": "2026-11-30T16:35:10+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "desc": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reportin",
+      "date": "2026-11-30T16:00:00+00:00",
+      "source": "GitHub Blog"
+    },
+    {
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "desc": "",
+      "date": "2026-11-30T15:10:01+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "link": "https://huggingface.co/blog/nvidia/autofa",
+      "desc": "",
+      "date": "2026-11-30T13:56:10+00:00",
+      "source": "Hugging Face"
+    },
     {
       "title": "Edge AI in wonderland",
       "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
       "desc": "",
       "date": "2026-11-30T11:16:32+00:00",
       "source": "Hugging Face"
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "desc": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "date": "2026-11-30T08:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "desc": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "date": "2026-11-30T00:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "desc": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "date": "2026-11-30T00:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "AI Fueled Fork Of Haiku OS Working On Vulkan Support - Phoronix",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kTlJFU29zS0podm5VT2hHWVpRSEt0bEdZcUEzc0k1M0NPWnhtdkh4ZU13VFJYUWZtSlVFQ2hRM1BZVjVkcVRQVGVIY0JqNVlVamppV3lZeDAtLW1YVHRsLXlxbw?oc=5",
+      "desc": "AI Fueled Fork Of Haiku OS Working On Vulkan Support Phoronix",
+      "date": "2026-11-29T11:31:00+00:00",
+      "source": "AI agents & coding"
     },
     {
       "title": "Open Source LLM Rankings Split: 4 Labs, 1M Context [2026] - shattered.io",
@@ -20,13 +146,6 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQk5HMHRvczhuWFd1NWRUSTI5WE03eDJyTzI2WGxRekROSE5udmRraDVtb0tkazdsenhEMGJmeDdHSHNjNHN6REZvMmMxZGlqODkxNEplakt1enhuX3RXR0pqRGVzeWs3T0JLNVdYMTlaVGQzQmZHUmt0bFdGeC1sTTlhT0Y0WXp4UnN6ejZaSTdLUQ?oc=5",
       "desc": "anvi'o ARCHITECTURE.md: LLMs Cannot Commit or Push explainx.ai",
       "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "11 best no-code AI agent builders to automate your workflows - Hostinger",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83MnhxbmpGclQ5ZnVQWGFkUkd4WUJtUWdjcWtrWXI3S2dlV1JFWGphc3ZURno4UE9Bd256UmJ0UmJkbWdmQnB1aFpFY29YdVdvQWJ5czBjZVBaZ1hScnpJZGo2eUZxQmlXS2poV2JRZnBodw?oc=5",
-      "desc": "11 best no-code AI agent builders to automate your workflows Hostinger",
-      "date": "2026-11-27T08:00:00+00:00",
       "source": "AI agents & coding"
     },
     {
@@ -44,13 +163,6 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "desc": "",
-      "date": "2026-11-26T05:05:36+00:00",
-      "source": "Hugging Face"
-    },
-    {
       "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
       "link": "https://huggingface.co/blog/training-swarms",
       "desc": "",
@@ -58,51 +170,23 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Where scientists draw the line on AI agents",
-      "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "desc": "",
-      "date": "2026-11-25T18:52:55+00:00",
-      "source": "Hugging Face"
-    },
-    {
       "title": "Art of play in the age of AI",
-      "link": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-      "desc": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
+      "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "desc": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
       "date": "2026-11-25T16:00:00+00:00",
       "source": "GitHub Blog"
     },
     {
-      "title": "A Chinese University’s New Weekly Allowance: 100 Million AI Tokens - Sixth Tone",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XUm1MMFh0SWZ4ZDAyUnRQTkliUjRVTV9IOTR1WUQza0k4MkJqQi1aTEtaVEE4WEktLXo4YWxMWDdDOUdlWldPbG1mQUVpT2c?oc=5",
-      "desc": "A Chinese University’s New Weekly Allowance: 100 Million AI Tokens Sixth Tone",
-      "date": "2026-11-25T15:21:26+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "How to choose the next safe step in application modernization",
-      "link": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
       "desc": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
       "date": "2026-11-25T15:00:00+00:00",
       "source": "GitHub Blog"
     },
     {
-      "title": "JetBrains finds agents may cheat with open source - The Register",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWRpX3ZkNllvUU5CcFVYTjNPNmFJelItZzMtZUp3Mk80amJTYzNzREdwNE8zWjVTZVlXWGh3R2EyWVNMcnRETGIzZE50M1NLZHhuS0huLUJXb0FKaDhfWXduZTBjejl4QWxuaXdENzU1aUw5M0QyVnIyaE5tN293bDM1ZHdSN2FrdTU0a091b213ZDFaYWFCblRmQlV5ZUhwekZ4UnBn?oc=5",
-      "desc": "JetBrains finds agents may cheat with open source The Register",
-      "date": "2026-11-25T14:07:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "An Indic Voice Agent with CUGA",
-      "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "desc": "",
-      "date": "2026-11-25T10:22:09+00:00",
-      "source": "Hugging Face"
-    },
-    {
-      "title": "Top 20 Sustainability AI Applications & 7 Tools - AIMultiple",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PWUtzbTctalByblIzNGhRZTZzY19maW5QSjJLU3o2MDlocE1TeG9JeXZNdXBaSTJTRGZGS3ZnWTB2STVrOU04MkY4b1hrUHBlRUE?oc=5",
-      "desc": "Top 20 Sustainability AI Applications & 7 Tools AIMultiple",
+      "title": "22 best AI coding tools for developers and beginners - Hostinger",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QRV8xcWduVHJkLWZkUzdLOENrZ3Bqd3hCSVdxZ251YllUQ25IZ01FakE0MndEX0I0Y1ZOcWVDQ0VRNnBtUWFadHVLc2NueEtGTG9PdkVzVzA4ZVhEd0FKVWF5b3VCbUlkd0d0Tg?oc=5",
+      "desc": "22 best AI coding tools for developers and beginners Hostinger",
       "date": "2026-11-25T08:00:00+00:00",
       "source": "AI agents & coding"
     },
@@ -114,23 +198,9 @@
       "source": "Hugging Face"
     },
     {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUdETW1TNzZiLWl5Z2lOUkhpRmtFMGNxY2dRVV9URkpQX3RVRGpVZGk5Q055WEY4elV1X2VHWlVCYzZTQUMydEk4YThidXZUOUh4dlBZVmpfZ21jaTZIeVRQaEFmdFN5MDNkNDhhYU5qdTJEN3ZQeGRXNG5NS215c3hxa2hFbEFjWW1DVE93UXFkdw?oc=5",
-      "desc": "GPT-6 models demonstrate intrinsic protein-design capabilities OpenAI",
-      "date": "2026-11-24T21:03:41+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "AI is moving way too fast - Silver Bulletin",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MUFpNM3hwS245VENHQy1WdUVwN0VtTS1Vek1VS3FTS0ljVVE4X3FPSlhxMDQ3YXlteDZxZVFMMWdxaVlReDRrWkNOMTd6R1N1TEE1eGRDT2ZOMHhLY3VIb0VBVjg?oc=5",
-      "desc": "AI is moving way too fast Silver Bulletin",
-      "date": "2026-11-24T18:24:31+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "These are the gifts developers will actually want",
-      "link": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-      "desc": "The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog .",
+      "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "desc": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog .",
       "date": "2026-11-24T16:00:00+00:00",
       "source": "GitHub Blog"
     },
@@ -142,13 +212,6 @@
       "source": "OpenAI"
     },
     {
-      "title": "Bedrock Data enhances AI agent governance with intent-aware DLP - Help Net Security",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBweVJ0T2xZWGhwU25lWWNEamZXcG91ckUwQXNYQmZZMFdidVdhbWJoSW9CMFNLVnlwX1NKc1RfWXlkUGVDS2p5SUZlMktjRDRaOFNGN3FreWdXcHd1SmNrU3FPbHVXZGt0dVZEOTJsNUZ2aHVD?oc=5",
-      "desc": "Bedrock Data enhances AI agent governance with intent-aware DLP Help Net Security",
-      "date": "2026-11-24T12:34:02+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "Searching for distant planets with Astra",
       "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
       "desc": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
@@ -156,30 +219,9 @@
       "source": "OpenAI"
     },
     {
-      "title": "Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
-      "desc": "Best Open Source AI Models in 2026, Ranked and Compared Fello AI",
-      "date": "2026-11-24T08:00:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "Inside Velox, The ‘Universal Engine Block’ For Big Data And AI - Open Source For You",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcUtGeU1OV0xXQmhaeHBua2VucUFRUDRfNWpfRElvMlJNejVmZ1lROFRxU09lSmZiTDRmNXk5dGxPS1VBc0oyZWxESXQzdWxrZzQ1YUtGaXFDQnY4cE42eUZnUXNQcUJxcGFpMDlKTEM3SURiSkNWMU5ieXJlUkdYVXFZRFEtaWZfdm9RdzlQbnNqbmZvMHo0WFZaRzd2ZTYy?oc=5",
-      "desc": "Inside Velox, The ‘Universal Engine Block’ For Big Data And AI Open Source For You",
-      "date": "2026-11-24T04:30:10+00:00",
-      "source": "Systems, storage & C++"
-    },
-    {
       "title": "How Intentful uses dots to make more time for growth",
       "link": "https://openai.com/business/customer-stories/intentful-dots",
       "desc": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "date": "2026-11-24T00:00:00+00:00",
-      "source": "OpenAI"
-    },
-    {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "link": "https://openai.com/business/customer-stories/ifood",
-      "desc": "",
       "date": "2026-11-24T00:00:00+00:00",
       "source": "OpenAI"
     },
@@ -191,6 +233,13 @@
       "source": "OpenAI"
     },
     {
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "link": "https://openai.com/business/customer-stories/ifood",
+      "desc": "",
+      "date": "2026-11-24T00:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
       "title": "OpenAI and Cisco introduce Shirudo",
       "link": "https://openai.com/index/introducing-shirudo",
       "desc": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
@@ -198,94 +247,38 @@
       "source": "OpenAI"
     },
     {
-      "title": "Connected intelligence for in-house legal",
-      "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "desc": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "date": "2026-11-23T08:00:00+00:00",
-      "source": "OpenAI"
-    },
-    {
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "desc": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "date": "2026-11-23T08:00:00+00:00",
-      "source": "OpenAI"
-    },
-    {
-      "title": "How to build and maintain an agentic evaluation",
-      "link": "https://huggingface.co/blog/agentic-evals",
-      "desc": "",
-      "date": "2026-11-23T00:00:00+00:00",
-      "source": "Hugging Face"
-    },
-    {
-      "title": "Perplexity and Intelligence",
-      "link": "https://openai.com/index/perplexity-and-intelligence",
-      "desc": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "date": "2026-11-22T00:00:00+00:00",
-      "source": "OpenAI"
-    },
-    {
-      "title": "Combatting adversarial distillation",
-      "link": "https://openai.com/index/combatting-adversarial-distillation",
-      "desc": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "date": "2026-11-20T10:00:00+00:00",
-      "source": "OpenAI"
-    },
-    {
-      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "link": "https://huggingface.co/blog/inkling2mini",
-      "desc": "",
-      "date": "2026-11-20T00:00:00+00:00",
-      "source": "Hugging Face"
-    },
-    {
       "title": "The best things in open source are built together",
-      "link": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "link": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
       "desc": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on The GitHub Blog .",
       "date": "2026-11-19T16:00:00+00:00",
       "source": "GitHub Blog"
     },
     {
       "title": "Maintainers don’t need more AI bug reports. They need fixes.",
-      "link": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+      "link": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
       "desc": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half. The post Maintainers don’t need",
       "date": "2026-11-17T18:29:29+00:00",
       "source": "GitHub Blog"
     },
     {
       "title": "Building the Agent Host Protocol for sessions that continue across devices",
-      "link": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+      "link": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
       "desc": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud. The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog .",
       "date": "2026-11-17T18:20:40+00:00",
       "source": "GitHub Blog"
     },
     {
       "title": "GitHub availability report: October 2026",
-      "link": "https://github.blog/news-insights/company-news/github-availability-report-october-2026/",
+      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
       "desc": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog .",
       "date": "2026-11-13T00:20:16+00:00",
       "source": "GitHub Blog"
     },
     {
       "title": "Build once, run on any agent: A practical guide to agent skills",
-      "link": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
       "desc": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any agent: A practical guide to agent skills appeared fi",
       "date": "2026-11-12T22:54:52+00:00",
-      "source": "GitHub Blog"
-    },
-    {
-      "title": "Git security vulnerabilities announced",
-      "link": "https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/",
-      "desc": "Git is releasing updates addressing six security vulnerabilities affecting clones, reference handling, merges, binary patches, and imports. Here is what users need to know. The post Git security vulnerabilities announced appeared first on The GitHub Blog .",
-      "date": "2026-11-10T18:00:00+00:00",
-      "source": "GitHub Blog"
-    },
-    {
-      "title": "Beyond code generation: A developer’s guide to agentic engineering",
-      "link": "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/",
-      "desc": "Writing code got faster. The work around it didn't. See how you can plan, write code, review changes, and investigate production issues with GitHub Copilot, and what work still needs your judgment. The post Beyond code generation: A developer’s guide to agenti",
-      "date": "2026-11-06T22:15:59+00:00",
       "source": "GitHub Blog"
     }
   ],
@@ -296,7 +289,7 @@
     },
     {
       "source": "Microsoft AI",
-      "error": "HTTP Error 410: Gone"
+      "error": "HTTP Error 504: Gateway Timeout"
     }
   ]
 }
