@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-11T18:26:51.173423+00:00",
+  "updated_at": "2026-12-12T17:05:16.308845+00:00",
   "items": [
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "desc": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "date": "2026-12-11T19:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "desc": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "date": "2026-12-11T14:59:34+00:00",
+      "source": "Google DeepMind"
+    },
     {
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
@@ -37,6 +51,13 @@
       "source": "Hugging Face"
     },
     {
+      "title": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "desc": "",
+      "date": "2026-12-10T17:06:40+00:00",
+      "source": "Google DeepMind"
+    },
+    {
       "title": "Training the next Olmo with Google Cloud TPUs",
       "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
       "desc": "",
@@ -65,18 +86,18 @@
       "source": "OpenAI"
     },
     {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "desc": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "date": "2026-12-10T13:59:25+00:00",
+      "source": "Google DeepMind"
+    },
+    {
       "title": "Additional privacy information for Australian users",
       "link": "https://openai.com/policies/au-privacy-information",
       "desc": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "date": "2026-12-10T12:00:00+00:00",
       "source": "OpenAI"
-    },
-    {
-      "title": "22 best AI coding tools for developers and beginners - Hostinger",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QRV8xcWduVHJkLWZkUzdLOENrZ3Bqd3hCSVdxZ251YllUQ25IZ01FakE0MndEX0I0Y1ZOcWVDQ0VRNnBtUWFadHVLc2NueEtGTG9PdkVzVzA4ZVhEd0FKVWF5b3VCbUlkd0d0Tg?oc=5",
-      "desc": "22 best AI coding tools for developers and beginners Hostinger",
-      "date": "2026-12-10T11:23:12+00:00",
-      "source": "AI agents & coding"
     },
     {
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -119,6 +140,13 @@
       "desc": "",
       "date": "2026-12-10T00:00:00+00:00",
       "source": "Hugging Face"
+    },
+    {
+      "title": "Penetration testing company Pentestica expands AI penetration testing to AI agents and MCP servers - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTlNSc3UtXy10QXp5eTdNMUItNDd3eExJenRVR3VZN3BBVXIwZV9HNW5MNFdRYXQ0UVhPN1JNVmQtcG9NUDdfVklDLXRLSUFLd0lQNXA2cWhWZnkzMWxPWE1LUTloZWVvVGJlLTNnUFNwMGhEZVhYdGRaNUFNR0VhQW03LWlwb2dQRHNQUmRkV1hHcUVKUzRHT0dVa0VyODNhekN4bzZuQzl1cjNQWlhLS3c1cTZYaTVWaHplMnJldlFfX0lTM2t6Vy1OQXNaMzc1VGRDa2I5c1pvSENFcU5HVENmSzY?oc=5",
+      "desc": "Penetration testing company Pentestica expands AI penetration testing to AI agents and MCP servers USA Today",
+      "date": "2026-12-09T23:09:02+00:00",
+      "source": "AI agents & coding"
     },
     {
       "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
@@ -184,10 +212,24 @@
       "source": "OpenAI"
     },
     {
+      "title": "Vibe Code Bench v1.1.1 Leaderboard and Methodology - Vals AI",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNQVF3LXpRUllGbjJ2TkhYcWQ5QjBPeWFkLXIzRjdFcm8wWnVqMFlta25hSVRNWjZySjRqTmlYNFF3U2ZvSVZHWGlDMTlJWTRucXJvN3hGaWwxYzA?oc=5",
+      "desc": "Vibe Code Bench v1.1.1 Leaderboard and Methodology Vals AI",
+      "date": "2026-12-09T08:00:00+00:00",
+      "source": "AI agents & coding"
+    },
+    {
       "title": "AI is shifting software’s competitive edge from code to data and customer relationships - Consultancy.eu",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU3N0RkhwdTdiZ0p2UDBuWTBGY1lqUXRFZ25fQXRsX0c2NDJ3Q2p3aWtaeEwzeTFsNU5zXzZwZlUxdTJKMFNMRDhJLUlsd1Y2SUl3dlMyQnc5eHh5cldxaGRBb0txTndrdzJkUExVQnRncVpMVnZuU0lVUG5sM0Vfd1FVYzJxdDFHZzNIRU04ZVRHMEdVSkF4eHdRbi1CTzJPN0NGZFQtSlBncjBKa3IyN0hmQ055YWQ2LXFkNXludFBKd9IBxwFBVV95cUxNSEowTFBIS3A0TkpTRDY5ajlvWDlLN0JMdFdGRHhKbGZndWJsZ21kNXhfOFFJNnVvd3o1a2NnNEZ1Q2c4OU4wakFaMDR1QjZlY2ZPR1pmemoyWjVSZ0RxcXZ4V3NnSU5lZy1DRk5aZU51TWRnMTB1RjdYaGREWkJUbE1TOHV0QXhCdFJXd00yNEpnYzB6NzJZXzdPNDYtOHBkSWpxNVFEdVhFcUJNclphU0RjU09TQ05nWG9xLUNVQTNfVGtFM2FN?oc=5",
       "desc": "AI is shifting software’s competitive edge from code to data and customer relationships Consultancy.eu",
       "date": "2026-12-09T05:29:10+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Best Local LLM for Coding: $0 Weights vs $2 API [2026] - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kTURBcWwzSTRiUHpabHFqcmc2czJzSnNDUzduR1dJdzlVenFteDlmVUdLOHdnWXVZMzZMdXd1R3MxTWg2SlZXOG8zanE2N21uTHNjamtpSk1zRGxlMU9QbF9Ca0J2NU9fd3RZbUdycS11WE9qRWY1bVA5Q3RzM28?oc=5",
+      "desc": "Best Local LLM for Coding: $0 Weights vs $2 API [2026] shattered.io",
+      "date": "2026-12-09T00:20:39+00:00",
       "source": "AI agents & coding"
     },
     {
@@ -212,24 +254,17 @@
       "source": "AI agents & coding"
     },
     {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "desc": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "date": "2026-12-08T08:00:00+00:00",
-      "source": "OpenAI"
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "desc": "",
+      "date": "2026-12-08T14:20:38+00:00",
+      "source": "Google DeepMind"
     },
     {
-      "title": "Vibe Code Bench v1.1.1 Leaderboard and Methodology - Vals AI",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNQVF3LXpRUllGbjJ2TkhYcWQ5QjBPeWFkLXIzRjdFcm8wWnVqMFlta25hSVRNWjZySjRqTmlYNFF3U2ZvSVZHWGlDMTlJWTRucXJvN3hGaWwxYzA?oc=5",
-      "desc": "Vibe Code Bench v1.1.1 Leaderboard and Methodology Vals AI",
-      "date": "2026-12-08T08:00:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "Can coding agents accelerate social science? - Anthropic",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
-      "desc": "Can coding agents accelerate social science? Anthropic",
-      "date": "2026-12-07T20:15:35+00:00",
+      "title": "What Is AI Observability?. Why Microsoft, CrowdStrike and Datadog… | by Jeet Laha | Dec, 2026 - DataDrivenInvestor",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZWVmYWZ4bUU4eWwxRDlaR2h4VlNqdDdSQU5ZMW11a2RzbzVEUmU3QzZwbjNISldZcGJKenNYSS1VZ2U0b3BjTHAtVkZ1MzRucmh5dFpfNFlMVUxyVGZNdF9XODJGMTJyT0o2U1JzQ29BeW11RG91dGZYaUJJLVJMUQ?oc=5",
+      "desc": "What Is AI Observability?. Why Microsoft, CrowdStrike and Datadog… | by Jeet Laha | Dec, 2026 DataDrivenInvestor",
+      "date": "2026-12-08T05:10:10+00:00",
       "source": "AI agents & coding"
     },
     {
@@ -238,13 +273,6 @@
       "desc": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-t",
       "date": "2026-12-07T16:54:29+00:00",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "AI agents for biology - Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBra1pvNHVaTFFOVUVvWFg0R1lNSWUyUmhmcjFzdGRrWnJnclhYYW1wOFpHQjRXOU5IMFA2Vnhhdy1hOWFHU1dTRGc3VUs2YnVIVmxWbHM0ck1oeGRWX1Vj?oc=5",
-      "desc": "AI agents for biology Nature",
-      "date": "2026-12-07T10:36:14+00:00",
-      "source": "AI agents & coding"
     },
     {
       "title": "Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
@@ -259,6 +287,20 @@
       "desc": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blo",
       "date": "2026-12-02T18:30:34+00:00",
       "source": "GitHub Blog"
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "desc": "",
+      "date": "2026-12-01T17:01:46+00:00",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "desc": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "date": "2026-12-01T16:58:29+00:00",
+      "source": "Google DeepMind"
     },
     {
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
@@ -280,13 +322,37 @@
       "desc": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
       "date": "2026-11-25T16:00:00+00:00",
       "source": "GitHub Blog"
+    },
+    {
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "desc": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "date": "2026-11-24T13:07:53+00:00",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "desc": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "date": "2026-11-23T16:59:40+00:00",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Introducing Gemini 4 Neon",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "desc": "",
+      "date": "2026-11-18T21:35:43+00:00",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "desc": "",
+      "date": "2026-11-18T21:35:43+00:00",
+      "source": "Google DeepMind"
     }
   ],
   "sources_failed": [
-    {
-      "source": "Google DeepMind",
-      "error": "not well-formed (invalid token): line 1, column 0"
-    },
     {
       "source": "Microsoft AI",
       "error": "HTTP Error 410: Gone"
