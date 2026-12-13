@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T17:05:16.308845+00:00",
+  "updated_at": "2026-12-13T16:18:48.077757+00:00",
   "items": [
     {
       "title": "Introducing GPT‑6.3 Astra",
@@ -14,6 +14,20 @@
       "desc": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "date": "2026-12-11T14:59:34+00:00",
       "source": "Google DeepMind"
+    },
+    {
+      "title": "Vibe Code Bench v1.1.1 Leaderboard and Methodology - Vals AI",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNQVF3LXpRUllGbjJ2TkhYcWQ5QjBPeWFkLXIzRjdFcm8wWnVqMFlta25hSVRNWjZySjRqTmlYNFF3U2ZvSVZHWGlDMTlJWTRucXJvN3hGaWwxYzA?oc=5",
+      "desc": "Vibe Code Bench v1.1.1 Leaderboard and Methodology Vals AI",
+      "date": "2026-12-11T08:00:00+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Large Multimodal Models (LMMs) vs LLMs - AIMultiple",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqR2tRT1ZJWUdpN3BxampmMUlLRkpNa0U4bVpvVExvaXc0ZmRUX3pHbFdJSjNfdk8wSXhxTEtuQVBKTkg1ZVRWb1JYcXZxcGdOODV2MGxmMDlsUQ?oc=5",
+      "desc": "Large Multimodal Models (LMMs) vs LLMs AIMultiple",
+      "date": "2026-12-11T08:00:00+00:00",
+      "source": "AI agents & coding"
     },
     {
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
@@ -212,13 +226,6 @@
       "source": "OpenAI"
     },
     {
-      "title": "Vibe Code Bench v1.1.1 Leaderboard and Methodology - Vals AI",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNQVF3LXpRUllGbjJ2TkhYcWQ5QjBPeWFkLXIzRjdFcm8wWnVqMFlta25hSVRNWjZySjRqTmlYNFF3U2ZvSVZHWGlDMTlJWTRucXJvN3hGaWwxYzA?oc=5",
-      "desc": "Vibe Code Bench v1.1.1 Leaderboard and Methodology Vals AI",
-      "date": "2026-12-09T08:00:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "AI is shifting software’s competitive edge from code to data and customer relationships - Consultancy.eu",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU3N0RkhwdTdiZ0p2UDBuWTBGY1lqUXRFZ25fQXRsX0c2NDJ3Q2p3aWtaeEwzeTFsNU5zXzZwZlUxdTJKMFNMRDhJLUlsd1Y2SUl3dlMyQnc5eHh5cldxaGRBb0txTndrdzJkUExVQnRncVpMVnZuU0lVUG5sM0Vfd1FVYzJxdDFHZzNIRU04ZVRHMEdVSkF4eHdRbi1CTzJPN0NGZFQtSlBncjBKa3IyN0hmQ055YWQ2LXFkNXludFBKd9IBxwFBVV95cUxNSEowTFBIS3A0TkpTRDY5ajlvWDlLN0JMdFdGRHhKbGZndWJsZ21kNXhfOFFJNnVvd3o1a2NnNEZ1Q2c4OU4wakFaMDR1QjZlY2ZPR1pmemoyWjVSZ0RxcXZ4V3NnSU5lZy1DRk5aZU51TWRnMTB1RjdYaGREWkJUbE1TOHV0QXhCdFJXd00yNEpnYzB6NzJZXzdPNDYtOHBkSWpxNVFEdVhFcUJNclphU0RjU09TQ05nWG9xLUNVQTNfVGtFM2FN?oc=5",
       "desc": "AI is shifting software’s competitive edge from code to data and customer relationships Consultancy.eu",
@@ -247,13 +254,6 @@
       "source": "OpenAI"
     },
     {
-      "title": "2026: The Year of AI Slop - Proofpoint",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95U2R2OThPQUNDN3MtYzVTbFRoZFRhWnBNTjUxUVk4cUxxXzZKUEVmaFBySUVCakh3Q2hRVkNMUU5kMVRoMkp0V2JxMy1JSEgxSTJ1N0FLUDlFX3NqekhCcW9Vc0x3cU9ERVUwaGRTb1BuN1B5OEE?oc=5",
-      "desc": "2026: The Year of AI Slop Proofpoint",
-      "date": "2026-12-08T16:27:35+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "Nano Banana 3 brings precise creative control to your images",
       "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
       "desc": "",
@@ -261,18 +261,18 @@
       "source": "Google DeepMind"
     },
     {
-      "title": "What Is AI Observability?. Why Microsoft, CrowdStrike and Datadog… | by Jeet Laha | Dec, 2026 - DataDrivenInvestor",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZWVmYWZ4bUU4eWwxRDlaR2h4VlNqdDdSQU5ZMW11a2RzbzVEUmU3QzZwbjNISldZcGJKenNYSS1VZ2U0b3BjTHAtVkZ1MzRucmh5dFpfNFlMVUxyVGZNdF9XODJGMTJyT0o2U1JzQ29BeW11RG91dGZYaUJJLVJMUQ?oc=5",
-      "desc": "What Is AI Observability?. Why Microsoft, CrowdStrike and Datadog… | by Jeet Laha | Dec, 2026 DataDrivenInvestor",
-      "date": "2026-12-08T05:10:10+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
       "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
       "desc": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-t",
       "date": "2026-12-07T16:54:29+00:00",
       "source": "GitHub Blog"
+    },
+    {
+      "title": "AI agents for biology - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBra1pvNHVaTFFOVUVvWFg0R1lNSWUyUmhmcjFzdGRrWnJnclhYYW1wOFpHQjRXOU5IMFA2Vnhhdy1hOWFHU1dTRGc3VUs2YnVIVmxWbHM0ck1oeGRWX1Vj?oc=5",
+      "desc": "AI agents for biology Nature",
+      "date": "2026-12-07T10:36:14+00:00",
+      "source": "AI agents & coding"
     },
     {
       "title": "Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
