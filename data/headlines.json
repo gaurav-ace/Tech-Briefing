@@ -1,19 +1,26 @@
 {
-  "updated_at": "2026-12-13T16:18:48.077757+00:00",
+  "updated_at": "2026-12-14T17:45:10.757317+00:00",
   "items": [
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "desc": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+      "date": "2026-12-14T20:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers - KDnuggets",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY1NUb3VhQmVLVzZ0c3ROOTFWUThveWgxVmNHM09oUzJYSldzeUdDY2tFOUIyYXpiU1FFZWlwcVJ6aVNhVWIxNjZjUUd2aTdMajlPZHdCbDFyZC1nMW4wc2tBeF80eWhjdFFVVGUyU2dXNmxJUlJ4R21pRFRibUZ4cg?oc=5",
+      "desc": "5 Self-Hosted AI Agents You Can Run on Free Tiers KDnuggets",
+      "date": "2026-12-14T13:06:16+00:00",
+      "source": "AI agents & coding"
+    },
     {
       "title": "Introducing GPT‑6.3 Astra",
       "link": "https://openai.com/index/introducing-gpt-6-3-astra",
       "desc": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "date": "2026-12-11T19:00:00+00:00",
       "source": "OpenAI"
-    },
-    {
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "desc": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "date": "2026-12-11T14:59:34+00:00",
-      "source": "Google DeepMind"
     },
     {
       "title": "Vibe Code Bench v1.1.1 Leaderboard and Methodology - Vals AI",
@@ -65,13 +72,6 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "desc": "",
-      "date": "2026-12-10T17:06:40+00:00",
-      "source": "Google DeepMind"
-    },
-    {
       "title": "Training the next Olmo with Google Cloud TPUs",
       "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
       "desc": "",
@@ -98,13 +98,6 @@
       "desc": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
       "date": "2026-12-10T14:00:00+00:00",
       "source": "OpenAI"
-    },
-    {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "desc": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "date": "2026-12-10T13:59:25+00:00",
-      "source": "Google DeepMind"
     },
     {
       "title": "Additional privacy information for Australian users",
@@ -233,13 +226,6 @@
       "source": "AI agents & coding"
     },
     {
-      "title": "Best Local LLM for Coding: $0 Weights vs $2 API [2026] - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kTURBcWwzSTRiUHpabHFqcmc2czJzSnNDUzduR1dJdzlVenFteDlmVUdLOHdnWXVZMzZMdXd1R3MxTWg2SlZXOG8zanE2N21uTHNjamtpSk1zRGxlMU9QbF9Ca0J2NU9fd3RZbUdycS11WE9qRWY1bVA5Q3RzM28?oc=5",
-      "desc": "Best Local LLM for Coding: $0 Weights vs $2 API [2026] shattered.io",
-      "date": "2026-12-09T00:20:39+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "Secure your repository in two minutes with gh secure",
       "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
       "desc": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
@@ -247,18 +233,18 @@
       "source": "GitHub Blog"
     },
     {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "desc": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "date": "2026-12-08T18:00:00+00:00",
-      "source": "OpenAI"
+      "title": "2026: The Year of AI Slop - Proofpoint",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95U2R2OThPQUNDN3MtYzVTbFRoZFRhWnBNTjUxUVk4cUxxXzZKUEVmaFBySUVCakh3Q2hRVkNMUU5kMVRoMkp0V2JxMy1JSEgxSTJ1N0FLUDlFX3NqekhCcW9Vc0x3cU9ERVUwaGRTb1BuN1B5OEE?oc=5",
+      "desc": "2026: The Year of AI Slop Proofpoint",
+      "date": "2026-12-08T16:27:35+00:00",
+      "source": "AI agents & coding"
     },
     {
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "desc": "",
-      "date": "2026-12-08T14:20:38+00:00",
-      "source": "Google DeepMind"
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFRiMi1YZmZOSThCek95TDlkdExjdjRNSWU4NVg1NEhmSGpGbUszZGNFeDRlNElMS3UwNDFjaHhUN3gxdklwVHlfeFhCNktrTHgxWHpRajBvNVJnTWFVOTRqcEEwSjBvaVd3VWF2bXN6QW5CUzYtY2lyekNlUG9DWQ?oc=5",
+      "desc": "5 AI Attacks of 2026: What to Test on Your Website Now The Hacker News",
+      "date": "2026-12-08T11:39:00+00:00",
+      "source": "AI agents & coding"
     },
     {
       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -268,39 +254,11 @@
       "source": "GitHub Blog"
     },
     {
-      "title": "AI agents for biology - Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBra1pvNHVaTFFOVUVvWFg0R1lNSWUyUmhmcjFzdGRrWnJnclhYYW1wOFpHQjRXOU5IMFA2Vnhhdy1hOWFHU1dTRGc3VUs2YnVIVmxWbHM0ck1oeGRWX1Vj?oc=5",
-      "desc": "AI agents for biology Nature",
-      "date": "2026-12-07T10:36:14+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
-      "desc": "Best Open Source AI Models in 2026, Ranked and Compared Fello AI",
-      "date": "2026-12-07T08:00:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "How do you build securely when AI is writing more of the code?",
       "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
       "desc": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blo",
       "date": "2026-12-02T18:30:34+00:00",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "desc": "",
-      "date": "2026-12-01T17:01:46+00:00",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "desc": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "date": "2026-12-01T16:58:29+00:00",
-      "source": "Google DeepMind"
     },
     {
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
@@ -322,37 +280,13 @@
       "desc": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
       "date": "2026-11-25T16:00:00+00:00",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "desc": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "date": "2026-11-24T13:07:53+00:00",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "desc": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "date": "2026-11-23T16:59:40+00:00",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Introducing Gemini 4 Neon",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "desc": "",
-      "date": "2026-11-18T21:35:43+00:00",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-      "desc": "",
-      "date": "2026-11-18T21:35:43+00:00",
-      "source": "Google DeepMind"
     }
   ],
   "sources_failed": [
+    {
+      "source": "Google DeepMind",
+      "error": "not well-formed (invalid token): line 1, column 0"
+    },
     {
       "source": "Microsoft AI",
       "error": "HTTP Error 410: Gone"
