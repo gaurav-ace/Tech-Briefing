@@ -1,11 +1,116 @@
 {
-  "updated_at": "2026-12-14T17:45:10.757317+00:00",
+  "updated_at": "2026-12-15T21:54:49.121587+00:00",
   "items": [
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "desc": "",
+      "date": "2026-12-15T18:01:30+00:00",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "desc": "",
+      "date": "2026-12-15T18:00:53+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "desc": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "date": "2026-12-15T18:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "desc": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "date": "2026-12-15T18:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "desc": "",
+      "date": "2026-12-15T17:53:30+00:00",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "desc": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blo",
+      "date": "2026-12-15T16:00:00+00:00",
+      "source": "GitHub Blog"
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "desc": "",
+      "date": "2026-12-15T15:47:52+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "desc": "",
+      "date": "2026-12-15T15:13:08+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "desc": "",
+      "date": "2026-12-15T09:55:26+00:00",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "desc": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "date": "2026-12-15T08:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "link": "https://openai.com/index/enterprise-ai-in-2027",
+      "desc": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "date": "2026-12-15T06:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "link": "https://huggingface.co/blog/diffusersjs",
+      "desc": "",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "link": "https://huggingface.co/blog/phonon-small",
+      "desc": "",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "Hugging Face"
+    },
     {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "desc": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+      "desc": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "date": "2026-12-14T20:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "Meet Skydive",
+      "link": "https://openai.com/index/meet-skydive",
+      "desc": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "date": "2026-12-14T18:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "Is insurance the answer?",
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "desc": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "date": "2026-12-14T18:00:00+00:00",
       "source": "OpenAI"
     },
     {
@@ -16,11 +121,39 @@
       "source": "AI agents & coding"
     },
     {
-      "title": "Introducing GPT‑6.3 Astra",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "desc": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "date": "2026-12-11T19:00:00+00:00",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "desc": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "date": "2026-12-14T12:00:00+00:00",
       "source": "OpenAI"
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "desc": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "date": "2026-12-14T00:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "desc": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "date": "2026-12-14T00:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "What's Left for Data Scientists After AI Coding Agents? (with Josh Starmer and Luis Serrano) - finance.biggo.com",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lVGowdk92RjZkZjkySlY1aXRoS0cySG4ySVFxczFCVzFESkU1aEltdi1LaXNfbnlpbC05UXhPQzlaWEtnRHM2aV9BanpSRDJ3YnlaMGhjQkpHYmR2enpR?oc=5",
+      "desc": "What's Left for Data Scientists After AI Coding Agents? (with Josh Starmer and Luis Serrano) finance.biggo.com",
+      "date": "2026-12-12T12:43:42+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "desc": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "date": "2026-12-11T14:59:34+00:00",
+      "source": "Google DeepMind"
     },
     {
       "title": "Vibe Code Bench v1.1.1 Leaderboard and Methodology - Vals AI",
@@ -30,18 +163,18 @@
       "source": "AI agents & coding"
     },
     {
+      "title": "Distilling US AI Models Gets Harder: GLM-5.5 Slips - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON3VqbUZpVHp0WnB1cDNBYjhKeHMyNlFYYmZPVGlQWmQxdUJRUlhIbkFSaFJwVWxnSWJ5SHdVNFBaYTdKcGx1RFlPV2xrWmdIVEtNUDhEalNpUHNwUExLSkdKSmJpS2FKLTM1d2lnaXlMSV9kMUZOelE5c3QxTl9VZHo2bXlPeEkxTWRHY3lBRDJUaDhkVEFSd3ZR?oc=5",
+      "desc": "Distilling US AI Models Gets Harder: GLM-5.5 Slips shattered.io",
+      "date": "2026-12-11T08:00:00+00:00",
+      "source": "AI agents & coding"
+    },
+    {
       "title": "Large Multimodal Models (LMMs) vs LLMs - AIMultiple",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqR2tRT1ZJWUdpN3BxampmMUlLRkpNa0U4bVpvVExvaXc0ZmRUX3pHbFdJSjNfdk8wSXhxTEtuQVBKTkg1ZVRWb1JYcXZxcGdOODV2MGxmMDlsUQ?oc=5",
       "desc": "Large Multimodal Models (LMMs) vs LLMs AIMultiple",
       "date": "2026-12-11T08:00:00+00:00",
       "source": "AI agents & coding"
-    },
-    {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "desc": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "OpenAI"
     },
     {
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
@@ -65,11 +198,11 @@
       "source": "GitHub Blog"
     },
     {
-      "title": "The Open Data Behind Nemotron Models",
-      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "title": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "desc": "",
-      "date": "2026-12-10T19:15:09+00:00",
-      "source": "Hugging Face"
+      "date": "2026-12-10T17:06:40+00:00",
+      "source": "Google DeepMind"
     },
     {
       "title": "Training the next Olmo with Google Cloud TPUs",
@@ -79,13 +212,6 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Investing in San Francisco",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
-      "desc": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "date": "2026-12-10T15:00:00+00:00",
-      "source": "OpenAI"
-    },
-    {
       "title": "Beyond the Book: An Illustrated Guide to AI Agents - O'Reilly Media",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdG1JcEJUM3UycmdyaGxZMGVxXzFLcWV5V1pUdC04clFVaHhvWmxnTHF2UVNJeTNScHVUUmxuR1BrdEt0VWVIZFhXWVBxY0pLNmhxT3RTakY0bTZqU2ZIWk0zamxNRGtPRDVyRzQyeTJpUTJBTEMwckQyeS00M01kUmhzZ19yNkk?oc=5",
       "desc": "Beyond the Book: An Illustrated Guide to AI Agents O'Reilly Media",
@@ -93,18 +219,11 @@
       "source": "AI agents & coding"
     },
     {
-      "title": "Honoring human rights defenders",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
-      "desc": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "date": "2026-12-10T14:00:00+00:00",
-      "source": "OpenAI"
-    },
-    {
-      "title": "Additional privacy information for Australian users",
-      "link": "https://openai.com/policies/au-privacy-information",
-      "desc": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "date": "2026-12-10T12:00:00+00:00",
-      "source": "OpenAI"
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "desc": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "date": "2026-12-10T13:59:25+00:00",
+      "source": "Google DeepMind"
     },
     {
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -114,11 +233,11 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Reconstructing molecular structures with AI",
-      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "desc": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "date": "2026-12-10T08:00:00+00:00",
-      "source": "OpenAI"
+      "title": "9 best agent harnesses in 2026 compared - Vercel",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85OXlyRGlPTjBvNmxSM3MtQnF0R2UtNi13d0FYU203dkhnaGtOa0Rjb2FvZ2xEX0ZZQTdLWUQzWmJxc0I0Z1ZZMG5QTG5sSURr?oc=5",
+      "desc": "9 best agent harnesses in 2026 compared Vercel",
+      "date": "2026-12-10T07:31:10+00:00",
+      "source": "AI agents & coding"
     },
     {
       "title": "GitHub availability report: November 2026",
@@ -135,32 +254,11 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Accelerating Color’s beta development with open models",
-      "link": "https://huggingface.co/blog/color-speech",
-      "desc": "",
-      "date": "2026-12-10T00:00:00+00:00",
-      "source": "Hugging Face"
-    },
-    {
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "desc": "",
-      "date": "2026-12-10T00:00:00+00:00",
-      "source": "Hugging Face"
-    },
-    {
       "title": "Penetration testing company Pentestica expands AI penetration testing to AI agents and MCP servers - USA Today",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTlNSc3UtXy10QXp5eTdNMUItNDd3eExJenRVR3VZN3BBVXIwZV9HNW5MNFdRYXQ0UVhPN1JNVmQtcG9NUDdfVklDLXRLSUFLd0lQNXA2cWhWZnkzMWxPWE1LUTloZWVvVGJlLTNnUFNwMGhEZVhYdGRaNUFNR0VhQW03LWlwb2dQRHNQUmRkV1hHcUVKUzRHT0dVa0VyODNhekN4bzZuQzl1cjNQWlhLS3c1cTZYaTVWaHplMnJldlFfX0lTM2t6Vy1OQXNaMzc1VGRDa2I5c1pvSENFcU5HVENmSzY?oc=5",
       "desc": "Penetration testing company Pentestica expands AI penetration testing to AI agents and MCP servers USA Today",
       "date": "2026-12-09T23:09:02+00:00",
       "source": "AI agents & coding"
-    },
-    {
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "desc": "",
-      "date": "2026-12-09T19:14:53+00:00",
-      "source": "Hugging Face"
     },
     {
       "title": "How the Growing Adoption of Open-Weight LLM Models Impacts AI-Enabled Coding - Communications of the ACM",
@@ -177,46 +275,11 @@
       "source": "GitHub Blog"
     },
     {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "desc": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "date": "2026-12-09T18:00:00+00:00",
-      "source": "OpenAI"
-    },
-    {
-      "title": "LiteLLM raises $24.7M to help companies control AI access and spending - SiliconANGLE",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR19famdnTkhDcDZSSUpRXzE4LXVtRERtZTVmbVkzTlVrT1BHT2NtaVFWRlFWYlVCZWdWdWhEZ1d1cGRUQWZ5QzV4VFV5ZWc1aGl0ZW5mQWhLUm9SOTFtUVpqNUlwbmZYSnBLdndhdGFZR2czUHBGTUJ6Vmd2VFVNb2tJU1RMSlZnQ3VmRXhZTVBiZ2RIQS1GS3E3RnpsaEpyNU5RV2haN0UxQQ?oc=5",
-      "desc": "LiteLLM raises $24.7M to help companies control AI access and spending SiliconANGLE",
-      "date": "2026-12-09T17:55:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "desc": "",
-      "date": "2026-12-09T17:04:49+00:00",
-      "source": "Hugging Face"
-    },
-    {
       "title": "12 years of the GitHub Security Bug Bounty program",
       "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
       "desc": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bount",
       "date": "2026-12-09T17:01:50+00:00",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "desc": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "date": "2026-12-09T16:00:00+00:00",
-      "source": "OpenAI"
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "desc": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "date": "2026-12-09T09:00:00+00:00",
-      "source": "OpenAI"
     },
     {
       "title": "AI is shifting software’s competitive edge from code to data and customer relationships - Consultancy.eu",
@@ -233,18 +296,11 @@
       "source": "GitHub Blog"
     },
     {
-      "title": "2026: The Year of AI Slop - Proofpoint",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95U2R2OThPQUNDN3MtYzVTbFRoZFRhWnBNTjUxUVk4cUxxXzZKUEVmaFBySUVCakh3Q2hRVkNMUU5kMVRoMkp0V2JxMy1JSEgxSTJ1N0FLUDlFX3NqekhCcW9Vc0x3cU9ERVUwaGRTb1BuN1B5OEE?oc=5",
-      "desc": "2026: The Year of AI Slop Proofpoint",
-      "date": "2026-12-08T16:27:35+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now - The Hacker News",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFRiMi1YZmZOSThCek95TDlkdExjdjRNSWU4NVg1NEhmSGpGbUszZGNFeDRlNElMS3UwNDFjaHhUN3gxdklwVHlfeFhCNktrTHgxWHpRajBvNVJnTWFVOTRqcEEwSjBvaVd3VWF2bXN6QW5CUzYtY2lyekNlUG9DWQ?oc=5",
-      "desc": "5 AI Attacks of 2026: What to Test on Your Website Now The Hacker News",
-      "date": "2026-12-08T11:39:00+00:00",
-      "source": "AI agents & coding"
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "desc": "",
+      "date": "2026-12-08T14:20:38+00:00",
+      "source": "Google DeepMind"
     },
     {
       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -261,6 +317,20 @@
       "source": "GitHub Blog"
     },
     {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "desc": "",
+      "date": "2026-12-01T17:01:46+00:00",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "desc": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "date": "2026-12-01T16:58:29+00:00",
+      "source": "Google DeepMind"
+    },
+    {
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
       "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
       "desc": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
@@ -275,18 +345,14 @@
       "source": "GitHub Blog"
     },
     {
-      "title": "Art of play in the age of AI",
-      "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-      "desc": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
-      "date": "2026-11-25T16:00:00+00:00",
-      "source": "GitHub Blog"
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "desc": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "date": "2026-11-24T13:07:53+00:00",
+      "source": "Google DeepMind"
     }
   ],
   "sources_failed": [
-    {
-      "source": "Google DeepMind",
-      "error": "not well-formed (invalid token): line 1, column 0"
-    },
     {
       "source": "Microsoft AI",
       "error": "HTTP Error 410: Gone"
