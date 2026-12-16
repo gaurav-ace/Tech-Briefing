@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-15T21:54:49.121587+00:00",
+  "updated_at": "2026-12-16T13:37:22.750111+00:00",
   "items": [
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "desc": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "date": "2026-12-16T00:00:00+00:00",
+      "source": "OpenAI"
+    },
     {
       "title": "Lyria 4: Evolving music generation into co-production",
       "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -16,16 +23,16 @@
       "source": "Hugging Face"
     },
     {
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "desc": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "desc": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "date": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI"
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "desc": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "desc": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "date": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI"
     },
@@ -58,6 +65,13 @@
       "source": "Hugging Face"
     },
     {
+      "title": "1053: What's Left for Data Scientists After AI Coding Agents? (with Josh Starmer and Luis Serrano) - finance.biggo.com",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lVGowdk92RjZkZjkySlY1aXRoS0cySG4ySVFxczFCVzFESkU1aEltdi1LaXNfbnlpbC05UXhPQzlaWEtnRHM2aV9BanpSRDJ3YnlaMGhjQkpHYmR2enpR?oc=5",
+      "desc": "1053: What's Left for Data Scientists After AI Coding Agents? (with Josh Starmer and Luis Serrano) finance.biggo.com",
+      "date": "2026-12-15T12:28:55+00:00",
+      "source": "AI agents & coding"
+    },
+    {
       "title": "Gemini Decision 2: A frontier decision model",
       "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "desc": "",
@@ -77,6 +91,13 @@
       "desc": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "date": "2026-12-15T06:00:00+00:00",
       "source": "OpenAI"
+    },
+    {
+      "title": "S2W Proposes Watermarking Technology for AI-Rewritten Code - THE ELEC, Korea Electronics Industry Media",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DUk9Cd3NOVXNDVl80UnRsZmdhUVN0OVk1cVlDdmR0Q19yM1ZCOE5fcmZNdE5LT0dQb3NCV1FuUjh0dktScGRScGtoa1VtVk1JWGNLOXVCWFRVN1c0T1ZJZEtsZXREcjg?oc=5",
+      "desc": "S2W Proposes Watermarking Technology for AI-Rewritten Code THE ELEC, Korea Electronics Industry Media",
+      "date": "2026-12-15T00:07:26+00:00",
+      "source": "AI agents & coding"
     },
     {
       "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
@@ -128,25 +149,11 @@
       "source": "OpenAI"
     },
     {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "desc": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "title": "How teams across MIXI build software with Codex",
+      "link": "https://openai.com/business/customer-stories/mixi-codex",
+      "desc": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "date": "2026-12-14T00:00:00+00:00",
       "source": "OpenAI"
-    },
-    {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "desc": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "date": "2026-12-14T00:00:00+00:00",
-      "source": "OpenAI"
-    },
-    {
-      "title": "What's Left for Data Scientists After AI Coding Agents? (with Josh Starmer and Luis Serrano) - finance.biggo.com",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lVGowdk92RjZkZjkySlY1aXRoS0cySG4ySVFxczFCVzFESkU1aEltdi1LaXNfbnlpbC05UXhPQzlaWEtnRHM2aV9BanpSRDJ3YnlaMGhjQkpHYmR2enpR?oc=5",
-      "desc": "What's Left for Data Scientists After AI Coding Agents? (with Josh Starmer and Luis Serrano) finance.biggo.com",
-      "date": "2026-12-12T12:43:42+00:00",
-      "source": "AI agents & coding"
     },
     {
       "title": "Easing power grid congestion",
@@ -156,9 +163,9 @@
       "source": "Google DeepMind"
     },
     {
-      "title": "Vibe Code Bench v1.1.1 Leaderboard and Methodology - Vals AI",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNQVF3LXpRUllGbjJ2TkhYcWQ5QjBPeWFkLXIzRjdFcm8wWnVqMFlta25hSVRNWjZySjRqTmlYNFF3U2ZvSVZHWGlDMTlJWTRucXJvN3hGaWwxYzA?oc=5",
-      "desc": "Vibe Code Bench v1.1.1 Leaderboard and Methodology Vals AI",
+      "title": "Large Multimodal Models (LMMs) vs LLMs - AIMultiple",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqR2tRT1ZJWUdpN3BxampmMUlLRkpNa0U4bVpvVExvaXc0ZmRUX3pHbFdJSjNfdk8wSXhxTEtuQVBKTkg1ZVRWb1JYcXZxcGdOODV2MGxmMDlsUQ?oc=5",
+      "desc": "Large Multimodal Models (LMMs) vs LLMs AIMultiple",
       "date": "2026-12-11T08:00:00+00:00",
       "source": "AI agents & coding"
     },
@@ -166,13 +173,6 @@
       "title": "Distilling US AI Models Gets Harder: GLM-5.5 Slips - shattered.io",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON3VqbUZpVHp0WnB1cDNBYjhKeHMyNlFYYmZPVGlQWmQxdUJRUlhIbkFSaFJwVWxnSWJ5SHdVNFBaYTdKcGx1RFlPV2xrWmdIVEtNUDhEalNpUHNwUExLSkdKSmJpS2FKLTM1d2lnaXlMSV9kMUZOelE5c3QxTl9VZHo2bXlPeEkxTWRHY3lBRDJUaDhkVEFSd3ZR?oc=5",
       "desc": "Distilling US AI Models Gets Harder: GLM-5.5 Slips shattered.io",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "Large Multimodal Models (LMMs) vs LLMs - AIMultiple",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqR2tRT1ZJWUdpN3BxampmMUlLRkpNa0U4bVpvVExvaXc0ZmRUX3pHbFdJSjNfdk8wSXhxTEtuQVBKTkg1ZVRWb1JYcXZxcGdOODV2MGxmMDlsUQ?oc=5",
-      "desc": "Large Multimodal Models (LMMs) vs LLMs AIMultiple",
       "date": "2026-12-11T08:00:00+00:00",
       "source": "AI agents & coding"
     },
@@ -282,10 +282,10 @@
       "source": "GitHub Blog"
     },
     {
-      "title": "AI is shifting software’s competitive edge from code to data and customer relationships - Consultancy.eu",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU3N0RkhwdTdiZ0p2UDBuWTBGY1lqUXRFZ25fQXRsX0c2NDJ3Q2p3aWtaeEwzeTFsNU5zXzZwZlUxdTJKMFNMRDhJLUlsd1Y2SUl3dlMyQnc5eHh5cldxaGRBb0txTndrdzJkUExVQnRncVpMVnZuU0lVUG5sM0Vfd1FVYzJxdDFHZzNIRU04ZVRHMEdVSkF4eHdRbi1CTzJPN0NGZFQtSlBncjBKa3IyN0hmQ055YWQ2LXFkNXludFBKd9IBxwFBVV95cUxNSEowTFBIS3A0TkpTRDY5ajlvWDlLN0JMdFdGRHhKbGZndWJsZ21kNXhfOFFJNnVvd3o1a2NnNEZ1Q2c4OU4wakFaMDR1QjZlY2ZPR1pmemoyWjVSZ0RxcXZ4V3NnSU5lZy1DRk5aZU51TWRnMTB1RjdYaGREWkJUbE1TOHV0QXhCdFJXd00yNEpnYzB6NzJZXzdPNDYtOHBkSWpxNVFEdVhFcUJNclphU0RjU09TQ05nWG9xLUNVQTNfVGtFM2FN?oc=5",
-      "desc": "AI is shifting software’s competitive edge from code to data and customer relationships Consultancy.eu",
-      "date": "2026-12-09T05:29:10+00:00",
+      "title": "Top 10: AI Model Monitoring Tools - Cyber Magazine",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RbzEwd2tjZVByMWotei1xQUU0Ykdya0k0Wi12SGtyRWpvTWlzVDBha1pzaUx0NXlXSzd2NjN6MkpqN2ZtVWQ3NVI5Qk1vTXN5Tzl4YS13UXJaZEtUQ0s4VjF6M1JtMXdfN2ZzMkctNDE5dw?oc=5",
+      "desc": "Top 10: AI Model Monitoring Tools Cyber Magazine",
+      "date": "2026-12-09T16:34:22+00:00",
       "source": "AI agents & coding"
     },
     {
