@@ -1,12 +1,68 @@
 {
-  "updated_at": "2026-12-16T13:37:22.750111+00:00",
+  "updated_at": "2026-12-17T08:39:58.771522+00:00",
   "items": [
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "desc": "",
+      "date": "2026-12-16T20:03:38+00:00",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "The NIMO series makes AI more accessible in materials development - EurekAlert!",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xTmJjZXUwQnJlOUxrVl9fLXZ1QnNoN0RKd2pVLWpVZWFYYW9FdXR0RzVQdWZSeU92N2RlSjU1UGlLeFVlZFdoLWkxeGZBdmo0Y0RLdFhPeUVqbzQw?oc=5",
+      "desc": "The NIMO series makes AI more accessible in materials development EurekAlert!",
+      "date": "2026-12-16T19:33:23+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "desc": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+      "date": "2026-12-16T17:31:44+00:00",
+      "source": "GitHub Blog"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "desc": "",
+      "date": "2026-12-16T16:00:35+00:00",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Ensarguet Open Source Pooling: 4 Postures, 1 Condition - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZjl1QXlfRTNlNDhOQnktMHZxNk5nTS1NcGtEYkNDSkd5emtFM013UVhqQUp4aDFMbTBSVG5RSWlPYTNfQXBUa1UzUmN2Rk9jWC16Q3dQMXZmbTNVcWg1S2ctNTlyUFNTOS1JcFI3TGJlWmtaRzhwOGVjMS1iSDNLT2JLaU5yUGNuX0F6YUE4Zk9jcHpoTDRHX1B0Yw?oc=5",
+      "desc": "Ensarguet Open Source Pooling: 4 Postures, 1 Condition shattered.io",
+      "date": "2026-12-16T15:51:56+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "desc": "",
+      "date": "2026-12-16T12:20:44+00:00",
+      "source": "Hugging Face"
+    },
     {
       "title": "How Deutsche Telekom turns conversation into connection",
       "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "desc": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "date": "2026-12-16T00:00:00+00:00",
       "source": "OpenAI"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "desc": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "date": "2026-12-16T00:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "desc": "",
+      "date": "2026-12-16T00:00:00+00:00",
+      "source": "Hugging Face"
     },
     {
       "title": "Lyria 4: Evolving music generation into co-production",
@@ -65,10 +121,10 @@
       "source": "Hugging Face"
     },
     {
-      "title": "1053: What's Left for Data Scientists After AI Coding Agents? (with Josh Starmer and Luis Serrano) - finance.biggo.com",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lVGowdk92RjZkZjkySlY1aXRoS0cySG4ySVFxczFCVzFESkU1aEltdi1LaXNfbnlpbC05UXhPQzlaWEtnRHM2aV9BanpSRDJ3YnlaMGhjQkpHYmR2enpR?oc=5",
-      "desc": "1053: What's Left for Data Scientists After AI Coding Agents? (with Josh Starmer and Luis Serrano) finance.biggo.com",
-      "date": "2026-12-15T12:28:55+00:00",
+      "title": "Terminal Coding Agent Crush 1.0 Ships - App Developer Magazine",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YeS10cnRuMzBNdWVxc0tOUDFOb2ZGcWQ1YkQzNVd1OHV0V1I1bGZWYnBuYVNYdkxTNGZ4Ri1fYkRpbjVLamJhNE1rb1lONVFwU1cxdmJKSUZ3aUxDQjdqb280OVEtWGJ2VHY5bXFJSVlQMWYzOXR4YzNTZw?oc=5",
+      "desc": "Terminal Coding Agent Crush 1.0 Ships App Developer Magazine",
+      "date": "2026-12-15T12:00:02+00:00",
       "source": "AI agents & coding"
     },
     {
@@ -91,13 +147,6 @@
       "desc": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "date": "2026-12-15T06:00:00+00:00",
       "source": "OpenAI"
-    },
-    {
-      "title": "S2W Proposes Watermarking Technology for AI-Rewritten Code - THE ELEC, Korea Electronics Industry Media",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DUk9Cd3NOVXNDVl80UnRsZmdhUVN0OVk1cVlDdmR0Q19yM1ZCOE5fcmZNdE5LT0dQb3NCV1FuUjh0dktScGRScGtoa1VtVk1JWGNLOXVCWFRVN1c0T1ZJZEtsZXREcjg?oc=5",
-      "desc": "S2W Proposes Watermarking Technology for AI-Rewritten Code THE ELEC, Korea Electronics Industry Media",
-      "date": "2026-12-15T00:07:26+00:00",
-      "source": "AI agents & coding"
     },
     {
       "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
@@ -149,11 +198,25 @@
       "source": "OpenAI"
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "link": "https://openai.com/business/customer-stories/mixi-codex",
-      "desc": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "date": "2026-12-14T00:00:00+00:00",
-      "source": "OpenAI"
+      "title": "Even With A Policy Against AI Code, Haiku OS Being Bombarded With LLM Bug Reports - Phoronix",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPTFBENUg0YkR2WU9LOW5tLUFLdEJ6SWFHajBjNS1FZ0RVNlcwcmYzOXpJS255TDUzTHlJX3Z4dmtmOFRiaTFnRU5wMS13dnRRNmdYNHE0WVBHa2s0eUQ4ZDVB?oc=5",
+      "desc": "Even With A Policy Against AI Code, Haiku OS Being Bombarded With LLM Bug Reports Phoronix",
+      "date": "2026-12-14T11:20:00+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Vibe Code Bench v1.1.1 Leaderboard and Methodology - Vals AI",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNQVF3LXpRUllGbjJ2TkhYcWQ5QjBPeWFkLXIzRjdFcm8wWnVqMFlta25hSVRNWjZySjRqTmlYNFF3U2ZvSVZHWGlDMTlJWTRucXJvN3hGaWwxYzA?oc=5",
+      "desc": "Vibe Code Bench v1.1.1 Leaderboard and Methodology Vals AI",
+      "date": "2026-12-14T08:00:00+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Cloudflare Releases Infire AI Inference Engine Code, Has No Plans to Use It for New Models - Tech Times",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ09VWnhaVzU0a2FKeFVtWDBRRnBkQXJOUkxZV1NzVUxHSjNrU0c0VXdSZ2oweHhJNzBibGZtM3pJSnVLUFRVMEdRN2NjU3F1eGoxZTRIOUhYYjdKeDU4RjRIQ29TVnFZMEpsZTVuOWx5Q3o3U21YUHFjdVZjaHBnT1lDRV9zY3RSS1h5UWlCLVRKaXhONTFFSWF4OWhkZy05VHFDUTFhNXFNU29JZ2IzUFZ6dGhaQV9fel9raFJOMnlkZnJ5anBOeFV5anVXdkpCXzZV?oc=5",
+      "desc": "Cloudflare Releases Infire AI Inference Engine Code, Has No Plans to Use It for New Models Tech Times",
+      "date": "2026-12-14T06:40:45+00:00",
+      "source": "AI agents & coding"
     },
     {
       "title": "Easing power grid congestion",
@@ -166,13 +229,6 @@
       "title": "Large Multimodal Models (LMMs) vs LLMs - AIMultiple",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqR2tRT1ZJWUdpN3BxampmMUlLRkpNa0U4bVpvVExvaXc0ZmRUX3pHbFdJSjNfdk8wSXhxTEtuQVBKTkg1ZVRWb1JYcXZxcGdOODV2MGxmMDlsUQ?oc=5",
       "desc": "Large Multimodal Models (LMMs) vs LLMs AIMultiple",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "Distilling US AI Models Gets Harder: GLM-5.5 Slips - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON3VqbUZpVHp0WnB1cDNBYjhKeHMyNlFYYmZPVGlQWmQxdUJRUlhIbkFSaFJwVWxnSWJ5SHdVNFBaYTdKcGx1RFlPV2xrWmdIVEtNUDhEalNpUHNwUExLSkdKSmJpS2FKLTM1d2lnaXlMSV9kMUZOelE5c3QxTl9VZHo2bXlPeEkxTWRHY3lBRDJUaDhkVEFSd3ZR?oc=5",
-      "desc": "Distilling US AI Models Gets Harder: GLM-5.5 Slips shattered.io",
       "date": "2026-12-11T08:00:00+00:00",
       "source": "AI agents & coding"
     },
@@ -205,6 +261,13 @@
       "source": "Google DeepMind"
     },
     {
+      "title": "I gave my local LLM one job, and no command runs on my PC until it signs off - XDA",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbFNZeUtvWjMtX25iU21fUDRNM1RwcDhVY2lSQWowaFpUNVEyekZBZ3lnYXJQT2ItY0l1V1JkdGNlT0lWcHc0SVVkVmJwWnhib1E5SGtyblNMaGlSYUpIdVFOclJvTVU5bFlOREcwbzVBUkFNOEpYZ3VsRnZfdkNjRjBGNkxESmN0eXh1Q24zRmNqLXBhRUR2bVRCQndCN1Zic2dnZEpmM08zZFU?oc=5",
+      "desc": "I gave my local LLM one job, and no command runs on my PC until it signs off XDA",
+      "date": "2026-12-10T17:00:23+00:00",
+      "source": "AI agents & coding"
+    },
+    {
       "title": "Training the next Olmo with Google Cloud TPUs",
       "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
       "desc": "",
@@ -226,46 +289,11 @@
       "source": "Google DeepMind"
     },
     {
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "desc": "",
-      "date": "2026-12-10T09:18:08+00:00",
-      "source": "Hugging Face"
-    },
-    {
-      "title": "9 best agent harnesses in 2026 compared - Vercel",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85OXlyRGlPTjBvNmxSM3MtQnF0R2UtNi13d0FYU203dkhnaGtOa0Rjb2FvZ2xEX0ZZQTdLWUQzWmJxc0I0Z1ZZMG5QTG5sSURr?oc=5",
-      "desc": "9 best agent harnesses in 2026 compared Vercel",
-      "date": "2026-12-10T07:31:10+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "GitHub availability report: November 2026",
       "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
       "desc": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
       "date": "2026-12-10T01:36:41+00:00",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "Phonon TTS now speaks 15 languages",
-      "link": "https://huggingface.co/blog/phonon-15-languages",
-      "desc": "",
-      "date": "2026-12-10T00:00:00+00:00",
-      "source": "Hugging Face"
-    },
-    {
-      "title": "Penetration testing company Pentestica expands AI penetration testing to AI agents and MCP servers - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTlNSc3UtXy10QXp5eTdNMUItNDd3eExJenRVR3VZN3BBVXIwZV9HNW5MNFdRYXQ0UVhPN1JNVmQtcG9NUDdfVklDLXRLSUFLd0lQNXA2cWhWZnkzMWxPWE1LUTloZWVvVGJlLTNnUFNwMGhEZVhYdGRaNUFNR0VhQW03LWlwb2dQRHNQUmRkV1hHcUVKUzRHT0dVa0VyODNhekN4bzZuQzl1cjNQWlhLS3c1cTZYaTVWaHplMnJldlFfX0lTM2t6Vy1OQXNaMzc1VGRDa2I5c1pvSENFcU5HVENmSzY?oc=5",
-      "desc": "Penetration testing company Pentestica expands AI penetration testing to AI agents and MCP servers USA Today",
-      "date": "2026-12-09T23:09:02+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "How the Growing Adoption of Open-Weight LLM Models Impacts AI-Enabled Coding - Communications of the ACM",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVi11Mzl1eXlfcGxYb1ZIOHdwbU1SaGh3UlJjMFRRcG1ua2lOWjhFenVrWEdULWFYejNadjRxcDE2Zy05SG9wQmlxc3RrZUhRdnFZUU5wZVpKSWFtTnY1NzZ3YVVCWkFkWnJBNlo2VzNqMUt5NURCQXNlR1F4aVprQVYzQl9NbUdySUQxTEZlWlZXS0tITnA0TTJnS0RXNWQtV2pXNW1R?oc=5",
-      "desc": "How the Growing Adoption of Open-Weight LLM Models Impacts AI-Enabled Coding Communications of the ACM",
-      "date": "2026-12-09T19:04:30+00:00",
-      "source": "AI agents & coding"
     },
     {
       "title": "Creative coding from algoraves to quantum computing",
@@ -280,13 +308,6 @@
       "desc": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bount",
       "date": "2026-12-09T17:01:50+00:00",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "Top 10: AI Model Monitoring Tools - Cyber Magazine",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RbzEwd2tjZVByMWotei1xQUU0Ykdya0k0Wi12SGtyRWpvTWlzVDBha1pzaUx0NXlXSzd2NjN6MkpqN2ZtVWQ3NVI5Qk1vTXN5Tzl4YS13UXJaZEtUQ0s4VjF6M1JtMXdfN2ZzMkctNDE5dw?oc=5",
-      "desc": "Top 10: AI Model Monitoring Tools Cyber Magazine",
-      "date": "2026-12-09T16:34:22+00:00",
-      "source": "AI agents & coding"
     },
     {
       "title": "Secure your repository in two minutes with gh secure",
@@ -324,32 +345,11 @@
       "source": "Google DeepMind"
     },
     {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "desc": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "date": "2026-12-01T16:58:29+00:00",
-      "source": "Google DeepMind"
-    },
-    {
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
       "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
       "desc": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
       "date": "2026-11-30T17:30:00+00:00",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-      "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-      "desc": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reportin",
-      "date": "2026-11-30T16:00:00+00:00",
-      "source": "GitHub Blog"
-    },
-    {
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "desc": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "date": "2026-11-24T13:07:53+00:00",
-      "source": "Google DeepMind"
     }
   ],
   "sources_failed": [
