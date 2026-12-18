@@ -1,6 +1,83 @@
 {
-  "updated_at": "2026-12-17T08:39:58.771522+00:00",
+  "updated_at": "2026-12-18T08:33:23.180347+00:00",
   "items": [
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "desc": "",
+      "date": "2026-12-18T05:00:13+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "AI Glossary: 40 AI Terms Explained in Plain Language - Memeburn",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5R0ZMUmJfNUI4RUpzOGRzaWZqQkVrTVMyU2g3Q2FnSzFLOXR0OEtXWnA3RVE1Vk9mOHdIWkk3bzhnd3l3c0hzUWdTOC1ad05VWUZMdFFFUUNuYlFOQkJsRXVjZVQxeWpPR3c?oc=5",
+      "desc": "AI Glossary: 40 AI Terms Explained in Plain Language Memeburn",
+      "date": "2026-12-18T01:49:30+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "desc": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitH",
+      "date": "2026-12-17T23:34:10+00:00",
+      "source": "GitHub Blog"
+    },
+    {
+      "title": "Go Contribution Policy Tackles LLM Code - App Developer Magazine",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9obXZGcDUtVUFKOWlneU1veUdEVE5HT1RtV25ldVJld1VLV2V1VEV2R19ISHdZdmhPSXp1TWVJVGVLbzkxNENrU2lmQ2U3V3JZOE92MDZTMUpYMmdEcENxWWVpTUdkOUZZdlJha1JnZExMZVplU1JGcWY4SmdtUQ?oc=5",
+      "desc": "Go Contribution Policy Tackles LLM Code App Developer Magazine",
+      "date": "2026-12-17T20:00:37+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "desc": "",
+      "date": "2026-12-17T19:24:18+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "desc": "",
+      "date": "2026-12-17T17:52:43+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Global post-election report",
+      "link": "https://openai.com/index/global-post-election-report",
+      "desc": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "date": "2026-12-17T17:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "Mooncrack: Attacker Targets AI Gateways for Cloud Takeover and Credential Theft - SECURITY.COM",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQzdFSTRnRXBlR0k2NXY3bUxRTGR6VlNFbEtlRXZmY0lxOUdFRUhOUGlYM1dnb081OW5EejZmNWNadjNGSVJZWmVLU2o4cGlJOXVKa0dRZU8wY1N4RkhCUTRvODZVMW11cjFTVFhfWmVQUDVsdE5pdHJOaHZWeE1aVXFkZUV1amV5WkE?oc=5",
+      "desc": "Mooncrack: Attacker Targets AI Gateways for Cloud Takeover and Credential Theft SECURITY.COM",
+      "date": "2026-12-17T11:12:26+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "desc": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "date": "2026-12-17T00:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "desc": "",
+      "date": "2026-12-17T00:00:00+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "link": "https://huggingface.co/blog/smolswarm",
+      "desc": "",
+      "date": "2026-12-17T00:00:00+00:00",
+      "source": "Hugging Face"
+    },
     {
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -72,11 +149,11 @@
       "source": "Google DeepMind"
     },
     {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "desc": "",
-      "date": "2026-12-15T18:00:53+00:00",
-      "source": "Hugging Face"
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "desc": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "date": "2026-12-15T18:00:00+00:00",
+      "source": "OpenAI"
     },
     {
       "title": "Dynamic Weird Machine Programming",
@@ -86,11 +163,11 @@
       "source": "OpenAI"
     },
     {
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "desc": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "title": "Introducing GPT-6 Sol and Luna - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
+      "desc": "Introducing GPT-6 Sol and Luna OpenAI",
       "date": "2026-12-15T18:00:00+00:00",
-      "source": "OpenAI"
+      "source": "AI agents & coding"
     },
     {
       "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -121,10 +198,10 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Terminal Coding Agent Crush 1.0 Ships - App Developer Magazine",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YeS10cnRuMzBNdWVxc0tOUDFOb2ZGcWQ1YkQzNVd1OHV0V1I1bGZWYnBuYVNYdkxTNGZ4Ri1fYkRpbjVLamJhNE1rb1lONVFwU1cxdmJKSUZ3aUxDQjdqb280OVEtWGJ2VHY5bXFJSVlQMWYzOXR4YzNTZw?oc=5",
-      "desc": "Terminal Coding Agent Crush 1.0 Ships App Developer Magazine",
-      "date": "2026-12-15T12:00:02+00:00",
+      "title": "1053: What's Left for Data Scientists After AI Coding Agents? (with Josh Starmer and Luis Serrano) - finance.biggo.com",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lVGowdk92RjZkZjkySlY1aXRoS0cySG4ySVFxczFCVzFESkU1aEltdi1LaXNfbnlpbC05UXhPQzlaWEtnRHM2aV9BanpSRDJ3YnlaMGhjQkpHYmR2enpR?oc=5",
+      "desc": "1053: What's Left for Data Scientists After AI Coding Agents? (with Josh Starmer and Luis Serrano) finance.biggo.com",
+      "date": "2026-12-15T12:43:42+00:00",
       "source": "AI agents & coding"
     },
     {
@@ -156,13 +233,6 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "link": "https://huggingface.co/blog/phonon-small",
-      "desc": "",
-      "date": "2026-12-15T00:00:00+00:00",
-      "source": "Hugging Face"
-    },
-    {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "link": "https://openai.com/index/norad-tracks-santa-2026",
       "desc": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
@@ -177,25 +247,11 @@
       "source": "OpenAI"
     },
     {
-      "title": "Is insurance the answer?",
-      "link": "https://openai.com/index/is-insurance-the-answer",
-      "desc": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "date": "2026-12-14T18:00:00+00:00",
-      "source": "OpenAI"
-    },
-    {
       "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers - KDnuggets",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY1NUb3VhQmVLVzZ0c3ROOTFWUThveWgxVmNHM09oUzJYSldzeUdDY2tFOUIyYXpiU1FFZWlwcVJ6aVNhVWIxNjZjUUd2aTdMajlPZHdCbDFyZC1nMW4wc2tBeF80eWhjdFFVVGUyU2dXNmxJUlJ4R21pRFRibUZ4cg?oc=5",
       "desc": "5 Self-Hosted AI Agents You Can Run on Free Tiers KDnuggets",
       "date": "2026-12-14T13:06:16+00:00",
       "source": "AI agents & coding"
-    },
-    {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "link": "https://openai.com/index/preserving-human-understanding",
-      "desc": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "date": "2026-12-14T12:00:00+00:00",
-      "source": "OpenAI"
     },
     {
       "title": "Even With A Policy Against AI Code, Haiku OS Being Bombarded With LLM Bug Reports - Phoronix",
@@ -205,17 +261,10 @@
       "source": "AI agents & coding"
     },
     {
-      "title": "Vibe Code Bench v1.1.1 Leaderboard and Methodology - Vals AI",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNQVF3LXpRUllGbjJ2TkhYcWQ5QjBPeWFkLXIzRjdFcm8wWnVqMFlta25hSVRNWjZySjRqTmlYNFF3U2ZvSVZHWGlDMTlJWTRucXJvN3hGaWwxYzA?oc=5",
-      "desc": "Vibe Code Bench v1.1.1 Leaderboard and Methodology Vals AI",
+      "title": "Top 23 Generative AI Finance Use Cases - AIMultiple",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWU2VBNWxybEkxWGd3VWJKaE5yTmRjTHIxNFEtdHF1bEJGREtxQ2V5U3N1eXl4eGcxenlIeW9PSlljVUdXQ05fWFJIWkRQRDZyMUxLcWQ3WQ?oc=5",
+      "desc": "Top 23 Generative AI Finance Use Cases AIMultiple",
       "date": "2026-12-14T08:00:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "Cloudflare Releases Infire AI Inference Engine Code, Has No Plans to Use It for New Models - Tech Times",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ09VWnhaVzU0a2FKeFVtWDBRRnBkQXJOUkxZV1NzVUxHSjNrU0c0VXdSZ2oweHhJNzBibGZtM3pJSnVLUFRVMEdRN2NjU3F1eGoxZTRIOUhYYjdKeDU4RjRIQ29TVnFZMEpsZTVuOWx5Q3o3U21YUHFjdVZjaHBnT1lDRV9zY3RSS1h5UWlCLVRKaXhONTFFSWF4OWhkZy05VHFDUTFhNXFNU29JZ2IzUFZ6dGhaQV9fel9raFJOMnlkZnJ5anBOeFV5anVXdkpCXzZV?oc=5",
-      "desc": "Cloudflare Releases Infire AI Inference Engine Code, Has No Plans to Use It for New Models Tech Times",
-      "date": "2026-12-14T06:40:45+00:00",
       "source": "AI agents & coding"
     },
     {
@@ -224,27 +273,6 @@
       "desc": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "date": "2026-12-11T14:59:34+00:00",
       "source": "Google DeepMind"
-    },
-    {
-      "title": "Large Multimodal Models (LMMs) vs LLMs - AIMultiple",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqR2tRT1ZJWUdpN3BxampmMUlLRkpNa0U4bVpvVExvaXc0ZmRUX3pHbFdJSjNfdk8wSXhxTEtuQVBKTkg1ZVRWb1JYcXZxcGdOODV2MGxmMDlsUQ?oc=5",
-      "desc": "Large Multimodal Models (LMMs) vs LLMs AIMultiple",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "link": "https://huggingface.co/blog/training-swarms-part-2",
-      "desc": "",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "Hugging Face"
-    },
-    {
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "link": "https://huggingface.co/blog/hf-s3ream",
-      "desc": "",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "Hugging Face"
     },
     {
       "title": "Update on the May 2026 GitHub security incident",
@@ -259,27 +287,6 @@
       "desc": "",
       "date": "2026-12-10T17:06:40+00:00",
       "source": "Google DeepMind"
-    },
-    {
-      "title": "I gave my local LLM one job, and no command runs on my PC until it signs off - XDA",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbFNZeUtvWjMtX25iU21fUDRNM1RwcDhVY2lSQWowaFpUNVEyekZBZ3lnYXJQT2ItY0l1V1JkdGNlT0lWcHc0SVVkVmJwWnhib1E5SGtyblNMaGlSYUpIdVFOclJvTVU5bFlOREcwbzVBUkFNOEpYZ3VsRnZfdkNjRjBGNkxESmN0eXh1Q24zRmNqLXBhRUR2bVRCQndCN1Zic2dnZEpmM08zZFU?oc=5",
-      "desc": "I gave my local LLM one job, and no command runs on my PC until it signs off XDA",
-      "date": "2026-12-10T17:00:23+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "desc": "",
-      "date": "2026-12-10T15:05:52+00:00",
-      "source": "Hugging Face"
-    },
-    {
-      "title": "Beyond the Book: An Illustrated Guide to AI Agents - O'Reilly Media",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdG1JcEJUM3UycmdyaGxZMGVxXzFLcWV5V1pUdC04clFVaHhvWmxnTHF2UVNJeTNScHVUUmxuR1BrdEt0VWVIZFhXWVBxY0pLNmhxT3RTakY0bTZqU2ZIWk0zamxNRGtPRDVyRzQyeTJpUTJBTEMwckQyeS00M01kUmhzZ19yNkk?oc=5",
-      "desc": "Beyond the Book: An Illustrated Guide to AI Agents O'Reilly Media",
-      "date": "2026-12-10T14:01:53+00:00",
-      "source": "AI agents & coding"
     },
     {
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
@@ -343,13 +350,6 @@
       "desc": "",
       "date": "2026-12-01T17:01:46+00:00",
       "source": "Google DeepMind"
-    },
-    {
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "desc": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
-      "date": "2026-11-30T17:30:00+00:00",
-      "source": "GitHub Blog"
     }
   ],
   "sources_failed": [
