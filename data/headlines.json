@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-19T08:13:36.701315+00:00",
+  "updated_at": "2026-12-20T08:29:59.975629+00:00",
   "items": [
+    {
+      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning - MarkTechPost",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXhQWmoxeWxVTE1iUkg0UlpWMk1oeUN1MmZMSm9tcVBNWFJ1TUFMeDlxeUh6dEdBYzB3eWwyb0xPTlNaRW52Um5waXdDUTBqLUo4M0dhX3R6QXZ5aFVwXzhxd3Z3RUJST3prOFlMTUlmZGR4UnZndG9hbkhDbXk0bTl4S3Nud2tpbktsSmtNTFNuNmE1SzkxRWRTQ0U2Z9IBngFBVV95cUxONXhQWmoxeWxVTE1iUkg0UlpWMk1oeUN1MmZMSm9tcVBNWFJ1TUFMeDlxeUh6dEdBYzB3eWwyb0xPTlNaRW52Um5waXdDUTBqLUo4M0dhX3R6QXZ5aFVwXzhxd3Z3RUJST3prOFlMTUlmZGR4UnZndG9hbkhDbXk0bTl4S3Nud2tpbktsSmtNTFNuNmE1SzkxRWRTQ0U2Zw?oc=5",
+      "desc": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning MarkTechPost",
+      "date": "2026-12-20T06:17:58+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
+      "desc": "Best Open Source AI Models in 2026, Ranked and Compared Fello AI",
+      "date": "2026-12-19T12:42:53+00:00",
+      "source": "AI agents & coding"
+    },
     {
       "title": "Five LiteLLM Proxy Flaws Let Attackers Take Over the AI Gateway and Steal Its Provider Keys - OX Security",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRnpQVXBqNjBQLUhkYWo5cGR1MmFSeVpiS3dFcGR6V0lrRy1zb0tCRjNtN2VoTEsxYU5EaHRCYkp4RDRhMENrUHNvMlR5X1k3NDhvLWd1TnNscjlLN0JRbXdEam5wVUt6NUpYd0JVWHkwVDZyWExpZUZxZlktaTJqajJJVkVWTHRRMTg4ag?oc=5",
@@ -9,10 +23,10 @@
       "source": "AI agents & coding"
     },
     {
-      "title": "Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
-      "desc": "Best Open Source AI Models in 2026, Ranked and Compared Fello AI",
-      "date": "2026-12-19T02:54:03+00:00",
+      "title": "Expanding our safeguards on AI research - Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "desc": "Expanding our safeguards on AI research Anthropic",
+      "date": "2026-12-19T01:45:19+00:00",
       "source": "AI agents & coding"
     },
     {
@@ -28,6 +42,13 @@
       "desc": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
       "date": "2026-12-18T16:00:00+00:00",
       "source": "GitHub Blog"
+    },
+    {
+      "title": "LLM Log Compression Tool ilogs Arrives - App Developer Magazine",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jT2ZxaWM3SkpWZF9xa1dtVmZRLXJLcWx2cEdacEVYN2NIQ2ZFVVV5dFlUT0Z4Nko4YnkwMVpUNTJ2RTFTUlZsSkdxV0lhSGM2VTZUQ0REZDNrNHR6alNaanNVMUdsUzByN05JaHpLNGRuTVMwTHVQbWo0dTU?oc=5",
+      "desc": "LLM Log Compression Tool ilogs Arrives App Developer Magazine",
+      "date": "2026-12-18T12:00:47+00:00",
+      "source": "AI agents & coding"
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -100,13 +121,6 @@
       "source": "GitHub Blog"
     },
     {
-      "title": "Go Contribution Policy Tackles LLM Code - App Developer Magazine",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9obXZGcDUtVUFKOWlneU1veUdEVE5HT1RtV25ldVJld1VLV2V1VEV2R19ISHdZdmhPSXp1TWVJVGVLbzkxNENrU2lmQ2U3V3JZOE92MDZTMUpYMmdEcENxWWVpTUdkOUZZdlJha1JnZExMZVplU1JGcWY4SmdtUQ?oc=5",
-      "desc": "Go Contribution Policy Tackles LLM Code App Developer Magazine",
-      "date": "2026-12-17T20:00:37+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "desc": "",
@@ -126,6 +140,13 @@
       "desc": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
       "date": "2026-12-17T17:00:00+00:00",
       "source": "OpenAI"
+    },
+    {
+      "title": "Vibe Code Bench v1.1.1 Leaderboard and Methodology - Vals AI",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNQVF3LXpRUllGbjJ2TkhYcWQ5QjBPeWFkLXIzRjdFcm8wWnVqMFlta25hSVRNWjZySjRqTmlYNFF3U2ZvSVZHWGlDMTlJWTRucXJvN3hGaWwxYzA?oc=5",
+      "desc": "Vibe Code Bench v1.1.1 Leaderboard and Methodology Vals AI",
+      "date": "2026-12-17T08:00:00+00:00",
+      "source": "AI agents & coding"
     },
     {
       "title": "PerfectTed is making AI everyone’s advantage",
@@ -149,11 +170,11 @@
       "source": "Hugging Face"
     },
     {
-      "title": "The NIMO series makes AI more accessible in materials development - EurekAlert!",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xTmJjZXUwQnJlOUxrVl9fLXZ1QnNoN0RKd2pVLWpVZWFYYW9FdXR0RzVQdWZSeU92N2RlSjU1UGlLeFVlZFdoLWkxeGZBdmo0Y0RLdFhPeUVqbzQw?oc=5",
-      "desc": "The NIMO series makes AI more accessible in materials development EurekAlert!",
-      "date": "2026-12-16T19:33:23+00:00",
-      "source": "AI agents & coding"
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "desc": "",
+      "date": "2026-12-16T20:03:38+00:00",
+      "source": "Google DeepMind"
     },
     {
       "title": "How to use evals to make GitHub Copilot more effective",
@@ -161,6 +182,13 @@
       "desc": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
       "date": "2026-12-16T17:31:44+00:00",
       "source": "GitHub Blog"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "desc": "",
+      "date": "2026-12-16T16:00:35+00:00",
+      "source": "Google DeepMind"
     },
     {
       "title": "Ensarguet Open Source Pooling: 4 Postures, 1 Condition - shattered.io",
@@ -177,13 +205,6 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Cumulative agentic skill creation through autonomous development and evolution - Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aV3B5dHpacEs2X0ZuTEdxX251LUxjM1Z0eFh3OXJnR0ZRSDZYblJVaGNoWHdkYi1nSG5TLUZ0U3hpR25qM1JVdXQwdUNaU0FjbksybzNTSUtLWUZUek1v?oc=5",
-      "desc": "Cumulative agentic skill creation through autonomous development and evolution Nature",
-      "date": "2026-12-16T11:12:13+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "How Deutsche Telekom turns conversation into connection",
       "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "desc": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
@@ -196,6 +217,20 @@
       "desc": "",
       "date": "2026-12-16T00:00:00+00:00",
       "source": "Hugging Face"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "desc": "",
+      "date": "2026-12-15T18:01:30+00:00",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "desc": "",
+      "date": "2026-12-15T17:53:30+00:00",
+      "source": "Google DeepMind"
     },
     {
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
@@ -219,6 +254,13 @@
       "source": "Hugging Face"
     },
     {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "desc": "",
+      "date": "2026-12-15T09:55:26+00:00",
+      "source": "Google DeepMind"
+    },
+    {
       "title": "AIM-Code Bench: Agentic Coding Benchmark - AIMultiple",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50eTN1NjlWeENaZ0t5dndUS1BKbWJxdVh2NVctN0EwNTNfTDVTd25hV3FtRlRkbENNWmNYbUlRaWMyZEJIZVMwS3V3?oc=5",
       "desc": "AIM-Code Bench: Agentic Coding Benchmark AIMultiple",
@@ -233,11 +275,11 @@
       "source": "AI agents & coding"
     },
     {
-      "title": "Even With A Policy Against AI Code, Haiku OS Being Bombarded With LLM Bug Reports - Phoronix",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPTFBENUg0YkR2WU9LOW5tLUFLdEJ6SWFHajBjNS1FZ0RVNlcwcmYzOXpJS255TDUzTHlJX3Z4dmtmOFRiaTFnRU5wMS13dnRRNmdYNHE0WVBHa2s0eUQ4ZDVB?oc=5",
-      "desc": "Even With A Policy Against AI Code, Haiku OS Being Bombarded With LLM Bug Reports Phoronix",
-      "date": "2026-12-14T11:20:00+00:00",
-      "source": "AI agents & coding"
+      "title": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "desc": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "date": "2026-12-11T14:59:34+00:00",
+      "source": "Google DeepMind"
     },
     {
       "title": "Update on the May 2026 GitHub security incident",
@@ -245,6 +287,20 @@
       "desc": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
       "date": "2026-12-10T22:01:44+00:00",
       "source": "GitHub Blog"
+    },
+    {
+      "title": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "desc": "",
+      "date": "2026-12-10T17:06:40+00:00",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "desc": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "date": "2026-12-10T13:59:25+00:00",
+      "source": "Google DeepMind"
     },
     {
       "title": "GitHub availability report: November 2026",
@@ -275,6 +331,20 @@
       "source": "GitHub Blog"
     },
     {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "desc": "",
+      "date": "2026-12-08T14:20:38+00:00",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Introducing Gemini Helium",
+      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "desc": "",
+      "date": "2026-12-08T14:20:38+00:00",
+      "source": "Google DeepMind"
+    },
+    {
       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
       "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
       "desc": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-t",
@@ -283,10 +353,6 @@
     }
   ],
   "sources_failed": [
-    {
-      "source": "Google DeepMind",
-      "error": "not well-formed (invalid token): line 1, column 0"
-    },
     {
       "source": "Microsoft AI",
       "error": "HTTP Error 410: Gone"
