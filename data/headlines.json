@@ -1,11 +1,18 @@
 {
-  "updated_at": "2026-12-20T08:29:59.975629+00:00",
+  "updated_at": "2026-12-21T09:18:15.949633+00:00",
   "items": [
     {
       "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning - MarkTechPost",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXhQWmoxeWxVTE1iUkg0UlpWMk1oeUN1MmZMSm9tcVBNWFJ1TUFMeDlxeUh6dEdBYzB3eWwyb0xPTlNaRW52Um5waXdDUTBqLUo4M0dhX3R6QXZ5aFVwXzhxd3Z3RUJST3prOFlMTUlmZGR4UnZndG9hbkhDbXk0bTl4S3Nud2tpbktsSmtNTFNuNmE1SzkxRWRTQ0U2Z9IBngFBVV95cUxONXhQWmoxeWxVTE1iUkg0UlpWMk1oeUN1MmZMSm9tcVBNWFJ1TUFMeDlxeUh6dEdBYzB3eWwyb0xPTlNaRW52Um5waXdDUTBqLUo4M0dhX3R6QXZ5aFVwXzhxd3Z3RUJST3prOFlMTUlmZGR4UnZndG9hbkhDbXk0bTl4S3Nud2tpbktsSmtNTFNuNmE1SzkxRWRTQ0U2Zw?oc=5",
       "desc": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning MarkTechPost",
       "date": "2026-12-20T06:17:58+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Google launches SpannerCG to cut coding agent token use - Emergent",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPekdFYi1LaDFrNFQ0M2Z1MnFOOHdzMnhwNTNNRFRmcm9jSDdqOVpkSXk4amNtVE5QOGZKWms0emhnSTNHajNZOWJnSUtqMlBqVF9BdTVGWl93amg5R25ZTXo3ZlFhelh3N3pxVVppX1hEM3ZkRWRLNjJKdlhpVDZ6aTR3SQ?oc=5",
+      "desc": "Google launches SpannerCG to cut coding agent token use Emergent",
+      "date": "2026-12-19T19:48:44+00:00",
       "source": "AI agents & coding"
     },
     {
@@ -42,13 +49,6 @@
       "desc": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
       "date": "2026-12-18T16:00:00+00:00",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "LLM Log Compression Tool ilogs Arrives - App Developer Magazine",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jT2ZxaWM3SkpWZF9xa1dtVmZRLXJLcWx2cEdacEVYN2NIQ2ZFVVV5dFlUT0Z4Nko4YnkwMVpUNTJ2RTFTUlZsSkdxV0lhSGM2VTZUQ0REZDNrNHR6alNaanNVMUdsUzByN05JaHpLNGRuTVMwTHVQbWo0dTU?oc=5",
-      "desc": "LLM Log Compression Tool ilogs Arrives App Developer Magazine",
-      "date": "2026-12-18T12:00:47+00:00",
-      "source": "AI agents & coding"
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -142,13 +142,6 @@
       "source": "OpenAI"
     },
     {
-      "title": "Vibe Code Bench v1.1.1 Leaderboard and Methodology - Vals AI",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNQVF3LXpRUllGbjJ2TkhYcWQ5QjBPeWFkLXIzRjdFcm8wWnVqMFlta25hSVRNWjZySjRqTmlYNFF3U2ZvSVZHWGlDMTlJWTRucXJvN3hGaWwxYzA?oc=5",
-      "desc": "Vibe Code Bench v1.1.1 Leaderboard and Methodology Vals AI",
-      "date": "2026-12-17T08:00:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "PerfectTed is making AI everyone’s advantage",
       "link": "https://openai.com/business/customer-stories/perfectted",
       "desc": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
@@ -191,13 +184,6 @@
       "source": "Google DeepMind"
     },
     {
-      "title": "Ensarguet Open Source Pooling: 4 Postures, 1 Condition - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZjl1QXlfRTNlNDhOQnktMHZxNk5nTS1NcGtEYkNDSkd5emtFM013UVhqQUp4aDFMbTBSVG5RSWlPYTNfQXBUa1UzUmN2Rk9jWC16Q3dQMXZmbTNVcWg1S2ctNTlyUFNTOS1JcFI3TGJlWmtaRzhwOGVjMS1iSDNLT2JLaU5yUGNuX0F6YUE4Zk9jcHpoTDRHX1B0Yw?oc=5",
-      "desc": "Ensarguet Open Source Pooling: 4 Postures, 1 Condition shattered.io",
-      "date": "2026-12-16T15:51:56+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "Hugging Face Memo Series",
       "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "desc": "",
@@ -217,6 +203,13 @@
       "desc": "",
       "date": "2026-12-16T00:00:00+00:00",
       "source": "Hugging Face"
+    },
+    {
+      "title": "Together AI Prompt Leak: 3 Models, 4 Days, 1 Credential - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbjBXUTRDUkhhclRQOG1TLWRadFgtZ0l2Y1otQ1JNbWpINTh5dHpJc25DaFlGVFRfNGFocVdaWk9BWWNqN2E1QllkRTFJa2V3MWVrSzRkZzdyb2dJTXp0dlQzZFc1V0FCbkY2U2xybDVqcThiUkt1SzI5OEtKcVE0cDE3SWxRWk1XZ1k1aTNR?oc=5",
+      "desc": "Together AI Prompt Leak: 3 Models, 4 Days, 1 Credential shattered.io",
+      "date": "2026-12-15T19:36:06+00:00",
+      "source": "AI agents & coding"
     },
     {
       "title": "Lyria 4: Evolving music generation into co-production",
@@ -272,6 +265,13 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY1NUb3VhQmVLVzZ0c3ROOTFWUThveWgxVmNHM09oUzJYSldzeUdDY2tFOUIyYXpiU1FFZWlwcVJ6aVNhVWIxNjZjUUd2aTdMajlPZHdCbDFyZC1nMW4wc2tBeF80eWhjdFFVVGUyU2dXNmxJUlJ4R21pRFRibUZ4cg?oc=5",
       "desc": "5 Self-Hosted AI Agents You Can Run on Free Tiers KDnuggets",
       "date": "2026-12-14T13:06:16+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Even With A Policy Against AI Code, Haiku OS Being Bombarded With LLM Bug Reports - Phoronix",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPTFBENUg0YkR2WU9LOW5tLUFLdEJ6SWFHajBjNS1FZ0RVNlcwcmYzOXpJS255TDUzTHlJX3Z4dmtmOFRiaTFnRU5wMS13dnRRNmdYNHE0WVBHa2s0eUQ4ZDVB?oc=5",
+      "desc": "Even With A Policy Against AI Code, Haiku OS Being Bombarded With LLM Bug Reports Phoronix",
+      "date": "2026-12-14T11:20:00+00:00",
       "source": "AI agents & coding"
     },
     {
