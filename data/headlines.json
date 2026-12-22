@@ -1,6 +1,97 @@
 {
-  "updated_at": "2026-12-21T09:18:15.949633+00:00",
+  "updated_at": "2026-12-22T09:17:27.344901+00:00",
   "items": [
+    {
+      "title": "Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
+      "desc": "Best Open Source AI Models in 2026, Ranked and Compared Fello AI",
+      "date": "2026-12-22T05:26:38+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "SOLO Trains LLM Agents With No Environment, Just Trajectories - AI Weekly",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRGFOVDlGalBFTm1UTDhidDNhbng0Rm9hTTl5Y0wtMkxYNnRMRFB5LW9wSDkwaDM0RE1YQkN6MVE1RFd2MjlwbDhNYmNwSXlBZkJlTjdpUFN3RVRjNlJEWmlOR2I5VXVXb3JGdjVmT1h2aHBkeTJuaEx3cWpSUkdBb19IQmFzd0owZ3N4aV9qZXA?oc=5",
+      "desc": "SOLO Trains LLM Agents With No Environment, Just Trajectories AI Weekly",
+      "date": "2026-12-22T00:27:15+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "What’s new in AI infrastructure and orchestration in December - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEJLWXRCYmZVWWdnRnoyMUh4dWktaWJEV1NJenBuRTNfMWQyd1RXTkx0V0wycnJFbmxxNHFnZFBsWFZKdl9SN1dXUjFTbVJ4Q1VYbjZCM0ZPMWNDcmRoM3R3ZmZNTUt4TE9vdHpEQTZFSF9oUXg5aXVZWEZhTGVJeURWOXBJaHF4MzE0N21TMW0tZmNTTUtXT19MUl8?oc=5",
+      "desc": "What’s new in AI infrastructure and orchestration in December Google Cloud",
+      "date": "2026-12-21T20:46:43+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+      "desc": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 Anthropic",
+      "date": "2026-12-21T20:02:35+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "desc": "",
+      "date": "2026-12-21T18:12:39+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Highlights from Git 2.98",
+      "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "desc": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+      "date": "2026-12-21T17:30:16+00:00",
+      "source": "GitHub Blog"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "desc": "",
+      "date": "2026-12-21T17:08:49+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "desc": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+      "date": "2026-12-21T16:00:00+00:00",
+      "source": "GitHub Blog"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "link": "https://openai.com/index/voyager",
+      "desc": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "date": "2026-12-21T14:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "desc": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "date": "2026-12-21T06:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "The next generation of game development",
+      "link": "https://openai.com/index/next-generation-game-development",
+      "desc": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "date": "2026-12-21T05:44:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "desc": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "date": "2026-12-21T00:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "desc": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "date": "2026-12-21T00:00:00+00:00",
+      "source": "OpenAI"
+    },
     {
       "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning - MarkTechPost",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXhQWmoxeWxVTE1iUkg0UlpWMk1oeUN1MmZMSm9tcVBNWFJ1TUFMeDlxeUh6dEdBYzB3eWwyb0xPTlNaRW52Um5waXdDUTBqLUo4M0dhX3R6QXZ5aFVwXzhxd3Z3RUJST3prOFlMTUlmZGR4UnZndG9hbkhDbXk0bTl4S3Nud2tpbktsSmtNTFNuNmE1SzkxRWRTQ0U2Z9IBngFBVV95cUxONXhQWmoxeWxVTE1iUkg0UlpWMk1oeUN1MmZMSm9tcVBNWFJ1TUFMeDlxeUh6dEdBYzB3eWwyb0xPTlNaRW52Um5waXdDUTBqLUo4M0dhX3R6QXZ5aFVwXzhxd3Z3RUJST3prOFlMTUlmZGR4UnZndG9hbkhDbXk0bTl4S3Nud2tpbktsSmtNTFNuNmE1SzkxRWRTQ0U2Zw?oc=5",
@@ -9,17 +100,10 @@
       "source": "AI agents & coding"
     },
     {
-      "title": "Google launches SpannerCG to cut coding agent token use - Emergent",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPekdFYi1LaDFrNFQ0M2Z1MnFOOHdzMnhwNTNNRFRmcm9jSDdqOVpkSXk4amNtVE5QOGZKWms0emhnSTNHajNZOWJnSUtqMlBqVF9BdTVGWl93amg5R25ZTXo3ZlFhelh3N3pxVVppX1hEM3ZkRWRLNjJKdlhpVDZ6aTR3SQ?oc=5",
-      "desc": "Google launches SpannerCG to cut coding agent token use Emergent",
-      "date": "2026-12-19T19:48:44+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
-      "desc": "Best Open Source AI Models in 2026, Ranked and Compared Fello AI",
-      "date": "2026-12-19T12:42:53+00:00",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk - Interconnects AI",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XcDBUWkVCTjE1NXoyRjZYTjdnak44NURzUk8yNVRCMzhvbUF0YzYwRnJ2RkFyRmVpdUY4VW5yMWF0VTZ0aktGRm41YjlTN2VCb3N1NmgyX3U1RXluS3VsUG96NGgxd2FvdzVJamRqN08tSTA?oc=5",
+      "desc": "Anthropic’s guardrails against open science will rapidly increase AI risk Interconnects AI",
+      "date": "2026-12-19T14:24:43+00:00",
       "source": "AI agents & coding"
     },
     {
@@ -72,16 +156,9 @@
       "source": "OpenAI"
     },
     {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "desc": "",
-      "date": "2026-12-18T05:00:13+00:00",
-      "source": "Hugging Face"
-    },
-    {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "desc": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "title": "From better models to faster inference with Etched",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "desc": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "date": "2026-12-18T00:00:00+00:00",
       "source": "OpenAI"
     },
@@ -89,20 +166,6 @@
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
       "link": "https://openai.com/business/customer-stories/qodo",
       "desc": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "date": "2026-12-18T00:00:00+00:00",
-      "source": "OpenAI"
-    },
-    {
-      "title": "Market beyond your means",
-      "link": "https://openai.com/index/market-beyond-your-means",
-      "desc": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "date": "2026-12-18T00:00:00+00:00",
-      "source": "OpenAI"
-    },
-    {
-      "title": "From better models to faster inference with Etched",
-      "link": "https://openai.com/index/faster-inference-with-etched",
-      "desc": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "date": "2026-12-18T00:00:00+00:00",
       "source": "OpenAI"
     },
@@ -133,20 +196,6 @@
       "desc": "",
       "date": "2026-12-17T17:52:43+00:00",
       "source": "Hugging Face"
-    },
-    {
-      "title": "Global post-election report",
-      "link": "https://openai.com/index/global-post-election-report",
-      "desc": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "date": "2026-12-17T17:00:00+00:00",
-      "source": "OpenAI"
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "link": "https://openai.com/business/customer-stories/perfectted",
-      "desc": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "date": "2026-12-17T00:00:00+00:00",
-      "source": "OpenAI"
     },
     {
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
@@ -191,13 +240,6 @@
       "source": "Hugging Face"
     },
     {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "desc": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "OpenAI"
-    },
-    {
       "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
       "link": "https://huggingface.co/blog/tokenizers-v1-release",
       "desc": "",
@@ -240,39 +282,11 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "desc": "",
-      "date": "2026-12-15T15:13:08+00:00",
-      "source": "Hugging Face"
-    },
-    {
       "title": "Gemini Decision 2: A frontier decision model",
       "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "desc": "",
       "date": "2026-12-15T09:55:26+00:00",
       "source": "Google DeepMind"
-    },
-    {
-      "title": "AIM-Code Bench: Agentic Coding Benchmark - AIMultiple",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50eTN1NjlWeENaZ0t5dndUS1BKbWJxdVh2NVctN0EwNTNfTDVTd25hV3FtRlRkbENNWmNYbUlRaWMyZEJIZVMwS3V3?oc=5",
-      "desc": "AIM-Code Bench: Agentic Coding Benchmark AIMultiple",
-      "date": "2026-12-15T08:00:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers - KDnuggets",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY1NUb3VhQmVLVzZ0c3ROOTFWUThveWgxVmNHM09oUzJYSldzeUdDY2tFOUIyYXpiU1FFZWlwcVJ6aVNhVWIxNjZjUUd2aTdMajlPZHdCbDFyZC1nMW4wc2tBeF80eWhjdFFVVGUyU2dXNmxJUlJ4R21pRFRibUZ4cg?oc=5",
-      "desc": "5 Self-Hosted AI Agents You Can Run on Free Tiers KDnuggets",
-      "date": "2026-12-14T13:06:16+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "Even With A Policy Against AI Code, Haiku OS Being Bombarded With LLM Bug Reports - Phoronix",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPTFBENUg0YkR2WU9LOW5tLUFLdEJ6SWFHajBjNS1FZ0RVNlcwcmYzOXpJS255TDUzTHlJX3Z4dmtmOFRiaTFnRU5wMS13dnRRNmdYNHE0WVBHa2s0eUQ4ZDVB?oc=5",
-      "desc": "Even With A Policy Against AI Code, Haiku OS Being Bombarded With LLM Bug Reports Phoronix",
-      "date": "2026-12-14T11:20:00+00:00",
-      "source": "AI agents & coding"
     },
     {
       "title": "Easing power grid congestion",
@@ -324,13 +338,6 @@
       "source": "GitHub Blog"
     },
     {
-      "title": "Secure your repository in two minutes with gh secure",
-      "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-      "desc": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
-      "date": "2026-12-08T20:06:26+00:00",
-      "source": "GitHub Blog"
-    },
-    {
       "title": "Nano Banana 3 brings precise creative control to your images",
       "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
       "desc": "",
@@ -343,13 +350,6 @@
       "desc": "",
       "date": "2026-12-08T14:20:38+00:00",
       "source": "Google DeepMind"
-    },
-    {
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "desc": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-t",
-      "date": "2026-12-07T16:54:29+00:00",
-      "source": "GitHub Blog"
     }
   ],
   "sources_failed": [
