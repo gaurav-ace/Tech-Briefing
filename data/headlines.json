@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-29T09:47:58.892861+00:00",
+  "updated_at": "2026-12-30T09:39:08.647665+00:00",
   "items": [
+    {
+      "title": "AI-free Haiku OS seeing lots of AI-related activity - The Register",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWEhaWF9ZZU5YbjNfS0F1UzNpc0R4LVV2VVZmakRNVUJ3b1J0RTBnWWlLTjVnRDFYUzZFbEZzVVVPTV9jSmhqNzVCV3FPZWphYUhMdVZDT01nblBaY2FnWTc4c0w5QzhBLU9RamVxbjdTdGJjbTZpLWVtNGIxNVcyQ3pORzI2MVAyc1R2U3kyb2JvUEhnQWxUQ1JqLVFOOU1JT3lfZ1RzZWhVX2xKM3h6VQ?oc=5",
+      "desc": "AI-free Haiku OS seeing lots of AI-related activity The Register",
+      "date": "2026-12-29T19:58:57+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "desc": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things ",
+      "date": "2026-12-29T16:00:00+00:00",
+      "source": "GitHub Blog"
+    },
     {
       "title": "Why Not Just Use an LLM to Detect Secrets? - GitGuardian Blog",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CUGNrS2s2b2taSFk1ZDJheDlxaElWYndrZDVwUUYxUVQwN0NDUXVXUUxuV3dyTWhKb2JqUzhITVY5TzF6RWdOOWhtOXY5MVVxSDYxaDZpZmZOT1dx?oc=5",
@@ -16,6 +30,20 @@
       "source": "GitHub Blog"
     },
     {
+      "title": "5 Open-Source Tools to Debug and Monitor AI Agents - KDnuggets",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQmlaTmY2R3ZYdVpIVFFabl9ha3RkNUxKOVFQZFFiNElFYzJxSmszN1Z6VExZeFowZXZMeGd4NDJDREdnYUtzM3dtNnIwTmpaaFhqT3A5NW9PWDRFS0dMbGtuc1dXVDRXSmQweVBtaDdzSHZVWEIwUXdMWm82dE9sUlVB?oc=5",
+      "desc": "5 Open-Source Tools to Debug and Monitor AI Agents KDnuggets",
+      "date": "2026-12-28T14:23:56+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "OKX CEO Star Xu Says AI Replaced 99% of Manual Coding - Emergent",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sS1hfeWNManpiejFPUWVIZHhyd3REb00yTTNuM1pTeWRsbXA2MjFLaC1CT2w2S2I5SEtuMFZidHFPdEltVDR1bnhRd2diS0d2TUM5MDR6SF95UGJMcnpkOVM0WWhza1p0NU1YVDJkTXc?oc=5",
+      "desc": "OKX CEO Star Xu Says AI Replaced 99% of Manual Coding Emergent",
+      "date": "2026-12-27T20:52:25+00:00",
+      "source": "AI agents & coding"
+    },
+    {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "desc": "",
@@ -23,11 +51,18 @@
       "source": "Google DeepMind"
     },
     {
-      "title": "If you must vibe code, here are some projects we'd like to see - The Register",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUS12aVotTk85ak9GOWtPMzhsZVQxSGxOdENrTkVpN1UzMHc5cldmODUtOVRhWW5MLTQ2YmVUT2FpZE5pV25tN2R1dDNFVTJHYmgxOGlSS2hlMjNvX0JyN1lkeEhRbTlQbVZKS3ExMHp0SDZhTWRiR21YYVRTTVdkZTVIZDZhZkkybGhvMGVCRThQa3JqWHE5UW44M3VBQVNZdXQzbjlvRzEwNXBZR2hsVDg1Vk1CR1l1LTlQaVc5VWhjbloxVjRyS3d0akNTV3JTYms1M040ako3Zw?oc=5",
-      "desc": "If you must vibe code, here are some projects we'd like to see The Register",
-      "date": "2026-12-26T08:32:00+00:00",
+      "title": "Top 35+ LLM Security Tools & Free Frameworks - AIMultiple",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPalFYM0RMaGlaNUpuREhqdG1rNVdTR1o3WW5YOG5qNE1TMFV5a0g1VjBiYUJEV012MjQ3RWFka1NsR0RfOWI5ZHFDMXhzYngza05R?oc=5",
+      "desc": "Top 35+ LLM Security Tools & Free Frameworks AIMultiple",
+      "date": "2026-12-27T08:00:00+00:00",
       "source": "AI agents & coding"
+    },
+    {
+      "title": "💻 Denver IT Roles With Multiple Senior & Remote-Friendly Openings - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSklYSmF1RHJmZTBpTUdYYWNrd2FwRndveU1xcWk4a3VDYzA4VVprWV9RNFZDZ1lpTmx6dFk1amVEcXpoTzJua3NZWEFRc2pMTlBTQnpEd0hVZVFOLVJJOFBuTDBicmRKakFHeEF2R1BZT0VvdENNYzdsOFhQbTlXbW9JWkxPelFBUFNyeWJkWlp4STN0TVVHazdRb1IwcFBIeWpoVzVvYWJ2bkxuWUdqT1dQSmhKVDBjQkI5c0FGMVNNNXhUYTR0a25qS2ozUQ?oc=5",
+      "desc": "💻 Denver IT Roles With Multiple Senior & Remote-Friendly Openings NewsBreak: Local News & Alerts",
+      "date": "2026-12-26T05:47:58+00:00",
+      "source": "Systems, storage & C++"
     },
     {
       "title": "10 best agentic AI frameworks to build intelligent AI agents - Hostinger",
@@ -51,17 +86,17 @@
       "source": "AI agents & coding"
     },
     {
-      "title": "Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
-      "desc": "Best Open Source AI Models in 2026, Ranked and Compared Fello AI",
-      "date": "2026-12-25T08:00:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "Huang Backs Open-Source AI as Claude Opus Faces Limits - shattered.io",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdEtzNzQ2eEdxWE5LcFgzTjVidXJ6VVFiWE41WWp2NklmOUhnOWZScE9RRWx3RGFUbFo5dk1LUzBTRlNqb1ZkdmxhNE5oMDB4aXBydXdaamxIdjZkMFJQampEMllrN2cxQVFNeEh4OERzUW4tbVlaemQ3N1c5bl9FTGVKeUIwUnIxN2pmRkNwMjZEU1hZT2dkRQ?oc=5",
       "desc": "Huang Backs Open-Source AI as Claude Opus Faces Limits shattered.io",
       "date": "2026-12-25T04:59:12+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Coreboot 26.12 Released With Updated AI Rules, New AMD EPYC Motherboards - Phoronix",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sOHdTYXhlLWppSkFGQlBpVEhNRmk0MEJMazlGTm5RX0VhRGdWN19vTjY3c2NOVzlIWm9GMHdFdnBYR0FtS2pPemFZQWljeVdvYm1CbXY3TzlNYUN3WVF0dTV6dw?oc=5",
+      "desc": "Coreboot 26.12 Released With Updated AI Rules, New AMD EPYC Motherboards Phoronix",
+      "date": "2026-12-24T20:35:00+00:00",
       "source": "AI agents & coding"
     },
     {
@@ -79,10 +114,10 @@
       "source": "Systems, storage & C++"
     },
     {
-      "title": "Large Multimodal Models (LMMs) vs LLMs - AIMultiple",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqR2tRT1ZJWUdpN3BxampmMUlLRkpNa0U4bVpvVExvaXc0ZmRUX3pHbFdJSjNfdk8wSXhxTEtuQVBKTkg1ZVRWb1JYcXZxcGdOODV2MGxmMDlsUQ?oc=5",
-      "desc": "Large Multimodal Models (LMMs) vs LLMs AIMultiple",
-      "date": "2026-12-23T08:00:00+00:00",
+      "title": "What Is GLM 5.2? Zhipu's 1M-Context Open Model - Fello AI",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9MNGNBVGhaWlNpaTN6bXFVeWtLMzNvcXBjZmFWVC1CazVKbFlVa0p2cW5mQ1JwUzRBLU5vcHRlc1hCdw?oc=5",
+      "desc": "What Is GLM 5.2? Zhipu's 1M-Context Open Model Fello AI",
+      "date": "2026-12-24T08:00:00+00:00",
       "source": "AI agents & coding"
     },
     {
@@ -98,13 +133,6 @@
       "desc": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "date": "2026-12-23T00:00:00+00:00",
       "source": "OpenAI"
-    },
-    {
-      "title": "Open-Source vs Commercial LLMs: The Complete Guide (2026) - SitePoint",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaG11OFNCN21wa0xESzl3UDZMaWhNSFIyc3BzZFNlNlRMc0x0NTRaN2VaS1FUTHFBY2JleWhNS1ZkTmtmOGItcjhaY2llSXZDZlZuRHJMQTVLOUNTTzc0dXh6eGRvX0VzWkRpLW1ZczY5cUwyUGdNSVp6X3pYYmFqQTgtZ01YQms?oc=5",
-      "desc": "Open-Source vs Commercial LLMs: The Complete Guide (2026) SitePoint",
-      "date": "2026-12-22T21:17:50+00:00",
-      "source": "AI agents & coding"
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -128,25 +156,11 @@
       "source": "Google DeepMind"
     },
     {
-      "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break - KDnuggets",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNE9sMEw0M2tFUjd5NXgxMV9udXZPcVYyd3pfeE82ek55MVJocEM0Ul9TU3VBb0tnVktnSjlvN2RlOUlfNElLUjZCUW16MzZEdGx6U1dWQnFrT3pZZlpMS3VHd2xkZG40OG95VElta0kwTGZMd0F4NDFaWVJnVWNHN1BIcG5UR0RjbjJjeGM2U3o?oc=5",
-      "desc": "7 Free Courses to Learn AI Engineering Over the Holiday Break KDnuggets",
-      "date": "2026-12-22T13:28:49+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "An update on OpenAI’s approach to safety cases",
       "link": "https://openai.com/index/openai-safety-cases-update",
       "desc": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "date": "2026-12-22T12:00:00+00:00",
       "source": "OpenAI"
-    },
-    {
-      "title": "ProgramBench Pro: Best Coding Agent Scores 69.1 of 100 - Emergent",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IQVFBdHhCY2l1bTB0SkpaOF9OcnQ1V25qZ2FlUjhHTERVWEdpdFl5R0hvd3daYlpudXdsb1Jub3lOLXUtRHAtd3Z6cTJ4bHUtczBoMGVPeVJIM1RjT1VFTjJKSVRsekFjY3FZc09pLWd2b0hVdEl0VEVsaw?oc=5",
-      "desc": "ProgramBench Pro: Best Coding Agent Scores 69.1 of 100 Emergent",
-      "date": "2026-12-22T11:50:57+00:00",
-      "source": "AI agents & coding"
     },
     {
       "title": "Opening an OpenAI Office in Canada",
@@ -364,13 +378,6 @@
       "desc": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
       "date": "2026-12-10T13:59:25+00:00",
       "source": "Google DeepMind"
-    },
-    {
-      "title": "GitHub availability report: November 2026",
-      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-      "desc": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
-      "date": "2026-12-10T01:36:41+00:00",
-      "source": "GitHub Blog"
     }
   ],
   "sources_failed": [
