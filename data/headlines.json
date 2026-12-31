@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-30T09:39:08.647665+00:00",
+  "updated_at": "2026-12-31T09:39:16.872778+00:00",
   "items": [
+    {
+      "title": "GCC LLM Skills - App Developer Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jb2VHRVZER20wTmloZ3RiUGdleVoyclQwMXIyQVlKNlphZGlMYWs4UEh6Ym4zckdsTGtrbmJqV3EwSDMzWjEtMGxhZ19oYzBNV0laOC1nWE1lTkVQ?oc=5",
+      "desc": "GCC LLM Skills App Developer Magazine",
+      "date": "2026-12-30T20:30:47+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "How to Build an AI Coding Agent (Step-by-Step) - Emergent",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iRVRuYmQxbEgwWElKbXU3QjF6MVZudVdBRVhDZEpXUmpoOER0cE1PbnlQT3RpdkVwazRvN2E0OGhST0Y2YllxcDNEOGRfMTJCZ2d6dzJjbDhVOTBOdWtlSTRlc2dGSTVZ?oc=5",
+      "desc": "How to Build an AI Coding Agent (Step-by-Step) Emergent",
+      "date": "2026-12-30T18:31:43+00:00",
+      "source": "AI agents & coding"
+    },
+    {
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "desc": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+      "date": "2026-12-30T16:00:00+00:00",
+      "source": "GitHub Blog"
+    },
     {
       "title": "AI-free Haiku OS seeing lots of AI-related activity - The Register",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWEhaWF9ZZU5YbjNfS0F1UzNpc0R4LVV2VVZmakRNVUJ3b1J0RTBnWWlLTjVnRDFYUzZFbEZzVVVPTV9jSmhqNzVCV3FPZWphYUhMdVZDT01nblBaY2FnWTc4c0w5QzhBLU9RamVxbjdTdGJjbTZpLWVtNGIxNVcyQ3pORzI2MVAyc1R2U3kyb2JvUEhnQWxUQ1JqLVFOOU1JT3lfZ1RzZWhVX2xKM3h6VQ?oc=5",
@@ -30,17 +51,10 @@
       "source": "GitHub Blog"
     },
     {
-      "title": "5 Open-Source Tools to Debug and Monitor AI Agents - KDnuggets",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQmlaTmY2R3ZYdVpIVFFabl9ha3RkNUxKOVFQZFFiNElFYzJxSmszN1Z6VExZeFowZXZMeGd4NDJDREdnYUtzM3dtNnIwTmpaaFhqT3A5NW9PWDRFS0dMbGtuc1dXVDRXSmQweVBtaDdzSHZVWEIwUXdMWm82dE9sUlVB?oc=5",
-      "desc": "5 Open-Source Tools to Debug and Monitor AI Agents KDnuggets",
-      "date": "2026-12-28T14:23:56+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "OKX CEO Star Xu Says AI Replaced 99% of Manual Coding - Emergent",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sS1hfeWNManpiejFPUWVIZHhyd3REb00yTTNuM1pTeWRsbXA2MjFLaC1CT2w2S2I5SEtuMFZidHFPdEltVDR1bnhRd2diS0d2TUM5MDR6SF95UGJMcnpkOVM0WWhza1p0NU1YVDJkTXc?oc=5",
-      "desc": "OKX CEO Star Xu Says AI Replaced 99% of Manual Coding Emergent",
-      "date": "2026-12-27T20:52:25+00:00",
+      "title": "Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
+      "desc": "Best Open Source AI Models in 2026, Ranked and Compared Fello AI",
+      "date": "2026-12-28T08:00:00+00:00",
       "source": "AI agents & coding"
     },
     {
@@ -58,25 +72,11 @@
       "source": "AI agents & coding"
     },
     {
-      "title": "💻 Denver IT Roles With Multiple Senior & Remote-Friendly Openings - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSklYSmF1RHJmZTBpTUdYYWNrd2FwRndveU1xcWk4a3VDYzA4VVprWV9RNFZDZ1lpTmx6dFk1amVEcXpoTzJua3NZWEFRc2pMTlBTQnpEd0hVZVFOLVJJOFBuTDBicmRKakFHeEF2R1BZT0VvdENNYzdsOFhQbTlXbW9JWkxPelFBUFNyeWJkWlp4STN0TVVHazdRb1IwcFBIeWpoVzVvYWJ2bkxuWUdqT1dQSmhKVDBjQkI5c0FGMVNNNXhUYTR0a25qS2ozUQ?oc=5",
-      "desc": "💻 Denver IT Roles With Multiple Senior & Remote-Friendly Openings NewsBreak: Local News & Alerts",
-      "date": "2026-12-26T05:47:58+00:00",
-      "source": "Systems, storage & C++"
-    },
-    {
-      "title": "10 best agentic AI frameworks to build intelligent AI agents - Hostinger",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Sd0N2WGRvam9jYTNQejlBczl6TXplLU1UWVBKWl9fanpJdDBqYUJNYVBURlRBTzlWc051Z1JMTzJ1elJ5dVFaWWF0bVN5RVhvNlRNc243YmNBQU5LR0p2YXhNVVQ0ZEY0dDFaS253?oc=5",
-      "desc": "10 best agentic AI frameworks to build intelligent AI agents Hostinger",
-      "date": "2026-12-25T18:20:10+00:00",
+      "title": "9 Free Local AI Tools for GPU Memory, Costs and LLM APIs - SitePoint",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlMl9ULUdlN0w3NnE3WWszTDdLVTVTdEl5RURpOVM4NW41X3dpckhVNF9Za0tMTDlnYlJmQVpSMk8tcDZHR1RZM21aWUJCX25VZjl3bGhPeVdaaDl3UkFKNA?oc=5",
+      "desc": "9 Free Local AI Tools for GPU Memory, Costs and LLM APIs SitePoint",
+      "date": "2026-12-27T02:10:17+00:00",
       "source": "AI agents & coding"
-    },
-    {
-      "title": "💻 Denver IT Jobs: Multiple High-Paying Tech & AI Roles - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZHdsUEl0Y3VKZ3hMV3Y4OGFZMVdKWUtTVFJTV0NXeXh5QXV1cFc4aE53SkdJTzhzc3ZCTkR2QXRkNXE5TUl6NzVFdVNOVkw2QU8zTkMyZDlldXl3VkdKbjhEaHJPTUZPN2RsQ0J4ZjJfanRrR2F0RlhEd3dZZ0JYTDlTYWFpc3NHblJ3NVlaSWtLYlUtTW5xbVViZVpBTDZhWG5uQVF1cktMNkdFOERqdk91SlhXbk9lZVJzS1JB?oc=5",
-      "desc": "💻 Denver IT Jobs: Multiple High-Paying Tech & AI Roles NewsBreak: Local News & Alerts",
-      "date": "2026-12-25T17:39:45+00:00",
-      "source": "Systems, storage & C++"
     },
     {
       "title": "MBZUAI 'LLM-Written' Transformers Hit 100% on Nine Benchmarks - AI Weekly",
@@ -93,31 +93,10 @@
       "source": "AI agents & coding"
     },
     {
-      "title": "Coreboot 26.12 Released With Updated AI Rules, New AMD EPYC Motherboards - Phoronix",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sOHdTYXhlLWppSkFGQlBpVEhNRmk0MEJMazlGTm5RX0VhRGdWN19vTjY3c2NOVzlIWm9GMHdFdnBYR0FtS2pPemFZQWljeVdvYm1CbXY3TzlNYUN3WVF0dTV6dw?oc=5",
-      "desc": "Coreboot 26.12 Released With Updated AI Rules, New AMD EPYC Motherboards Phoronix",
-      "date": "2026-12-24T20:35:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
-      "title": "💻 Kirkland WA Tech: Multiple Google Roles at $147K–$300K+ - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWFFUOHRXSlJzNlRiWnJtUXlVREJuVDRiZEFSMkE5MWpMMFpfU0tMbU1ISXVvdFJRbjdnU3gtZVRDMW9tRXRaX0R1YXVNTFlqWXFIbVJRd08wZ1NRVmJDSXIxMUNEUWd1RzdVcXlDUnNEc2JGdDczOGNFT2UyOU9DYkZPUDhNUzJzbm1nVWFCaXZmZmlYaEVaU3VSY29fUGFyNWd1czNQd2FPa2lJSC1Nd3BfaDhSSkZzRjg5OXlmSlRVREE?oc=5",
-      "desc": "💻 Kirkland WA Tech: Multiple Google Roles at $147K–$300K+ NewsBreak: Local News & Alerts",
-      "date": "2026-12-24T19:16:54+00:00",
-      "source": "Systems, storage & C++"
-    },
-    {
-      "title": "💻 San Jose Tech: Multiple High-Paying IT & AI Roles Open Now - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcTFoX2tNM1JaZTgzbmJXZG94cUl0UHNnc0ZIMm5vMG5FdnZNLW13QW93STJBZFlkczNRbmJwd1pZVWFuRjlVX3lqYlZMcTFvWEFZWVBBQlppdTctNF8yT19TNzlra1paLTZZVlR4ZmF5dE5XSmNsNUp6TGJfLWpJRFp4RnRGRGNHdE45U29vMmFncFBwQXVVd2NxMGpaNUZiWnZfX0xmQ1BPOWJUT0FDeENkX1dvWjVsVFZwYkFvSnM5dnJlbWdsVA?oc=5",
-      "desc": "💻 San Jose Tech: Multiple High-Paying IT & AI Roles Open Now NewsBreak: Local News & Alerts",
-      "date": "2026-12-24T17:40:04+00:00",
-      "source": "Systems, storage & C++"
-    },
-    {
-      "title": "What Is GLM 5.2? Zhipu's 1M-Context Open Model - Fello AI",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9MNGNBVGhaWlNpaTN6bXFVeWtLMzNvcXBjZmFWVC1CazVKbFlVa0p2cW5mQ1JwUzRBLU5vcHRlc1hCdw?oc=5",
-      "desc": "What Is GLM 5.2? Zhipu's 1M-Context Open Model Fello AI",
-      "date": "2026-12-24T08:00:00+00:00",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONkw3bVVoVDlLdGxqT0JJN01JWnZ5YXFiZVdoNmZBNVNuS2hzMzBhSTQwOVZNY3ltUGswUXQyX1R3OUkyUm5qOUp2UC1RaHFIckJZeGJHZ1p5UG1sRWZoeTFzZTlTUmJTYS1hNm9SR1o3UVA1VzdvX2JxSXQ4Wnoyb3RfZmUxWFdKeFZKSjJUYWE?oc=5",
+      "desc": "In defense of OpenAI’s anti-capitalist poet AI agents TechCrunch",
+      "date": "2026-12-24T22:32:42+00:00",
       "source": "AI agents & coding"
     },
     {
@@ -357,13 +336,6 @@
       "desc": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "date": "2026-12-11T14:59:34+00:00",
       "source": "Google DeepMind"
-    },
-    {
-      "title": "Update on the May 2026 GitHub security incident",
-      "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "desc": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
-      "date": "2026-12-10T22:01:44+00:00",
-      "source": "GitHub Blog"
     },
     {
       "title": "Accurate, robust transcription for real-world audio",
