@@ -1,12 +1,26 @@
 {
-  "updated_at": "2027-01-01T09:57:48.901109+00:00",
+  "updated_at": "2027-01-02T09:24:52.448977+00:00",
   "items": [
+    {
+      "title": "2026 LLMs: Simon Willison Tools-in-a-Loop Guide - explainx.ai",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0w2Q1drRXlIVzJLckJwLVRSR0RpNzdYNEpzaGZSUWNYQ2NQVmpjZDYxY3A5MFItSjVsN3p1VDRJY1M4NlBtX3pBWUhiQW55cF8xT0pkWUhIWEZUUm9jWVBlRXpIaXhZT3dNNmltQWktR05vdnhFVDc2WE9jY0hzTVkycHdtN0E2N1l6NlpQMnUxWi01bGRRMEs2UGlzOGM?oc=5",
+      "desc": "2026 LLMs: Simon Willison Tools-in-a-Loop Guide explainx.ai",
+      "date": "2027-01-02T00:00:00+00:00",
+      "source": "AI agents & coding"
+    },
     {
       "title": "IOI Opens MELD, PatientGen: 2 Healthcare AI Tools - shattered.io",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRk9XVEozTlRSWVE4Mmd1TzhuZFZiY3U2cTZfZE9LS2VEcmw2dzNZSlZ3Z3BJN0RPUHFTWEU0cS1ab3FMMmlGT0JQaGFLN2QwYi1peU85ZWpMOFpaYXRaMEh1TkxKYzNHWU96UVdyU1Y5MTg3dVBacmlQT1V6N0pLUjZUR3FrMXdSdklqeDZkYXpzQ0EtRktnZUJR?oc=5",
       "desc": "IOI Opens MELD, PatientGen: 2 Healthcare AI Tools shattered.io",
       "date": "2027-01-01T00:20:45+00:00",
       "source": "AI agents & coding"
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "desc": "",
+      "date": "2026-12-31T00:00:00+00:00",
+      "source": "Hugging Face"
     },
     {
       "title": "How to Build an AI Coding Agent (Step-by-Step) - Emergent",
@@ -23,11 +37,11 @@
       "source": "GitHub Blog"
     },
     {
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "link": "https://huggingface.co/blog/agentic-resource-discovery",
-      "desc": "",
-      "date": "2026-12-30T00:00:00+00:00",
-      "source": "Hugging Face"
+      "title": "💻 Waltham IT Hiring Now: Multiple Senior Tech & AI Roles - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZFdLbC1uTFFGVFU5YUY4N1BlOG5ydjl1SmFqakx5eVNycHNwNXA2cXdzZGlFblNQSU5HVUdfMkx6QTlfdnNLV0h4NTVqTXRvNk01LTZZSUVPTkFMakgyR212R2sxVm1fdTVTUEVQeU5WdFhuXzVIVVFlZENwMm5WQ1BsZER3U2hxY09jTDFFUGVia0NyU2NvcDQtSGR0RUppWm5aZkVoSU1BZDJ4SmFsTWtmRml1b2l6R19RSXo1emxjdw?oc=5",
+      "desc": "💻 Waltham IT Hiring Now: Multiple Senior Tech & AI Roles NewsBreak: Local News & Alerts",
+      "date": "2026-12-29T21:33:31+00:00",
+      "source": "Systems, storage & C++"
     },
     {
       "title": "AI-free Haiku OS seeing lots of AI-related activity - The Register",
@@ -86,25 +100,11 @@
       "source": "AI agents & coding"
     },
     {
-      "title": "Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
-      "desc": "Best Open Source AI Models in 2026, Ranked and Compared Fello AI",
-      "date": "2026-12-28T08:00:00+00:00",
-      "source": "AI agents & coding"
-    },
-    {
       "title": "Beyond Chat: How to Set Up Local LLM Code Completion in VS Code with Ollama - SitePoint",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QVGJFNjJhR3lyZnZHeF9pVG9rUXJzVmxXRFVPYUJINzVnVWRKWjNqUTQ4aC1UOVNCX1poS002QlFWM25PY3lmd0tCdmpTNGlHN3VCQ1NWX3pKSHJmLUlmX3BSbnFmWDVOME1PNzZnRUpkSElYcVE?oc=5",
       "desc": "Beyond Chat: How to Set Up Local LLM Code Completion in VS Code with Ollama SitePoint",
       "date": "2026-12-27T21:51:20+00:00",
       "source": "AI agents & coding"
-    },
-    {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "desc": "",
-      "date": "2026-12-27T14:50:31+00:00",
-      "source": "Google DeepMind"
     },
     {
       "title": "Animating worlds",
@@ -133,13 +133,6 @@
       "desc": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
       "date": "2026-12-22T16:00:00+00:00",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "desc": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "date": "2026-12-22T14:02:46+00:00",
-      "source": "Google DeepMind"
     },
     {
       "title": "An update on OpenAI’s approach to safety cases",
@@ -268,25 +261,11 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "desc": "",
-      "date": "2026-12-16T20:03:38+00:00",
-      "source": "Google DeepMind"
-    },
-    {
       "title": "How to use evals to make GitHub Copilot more effective",
       "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
       "desc": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
       "date": "2026-12-16T17:31:44+00:00",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "desc": "",
-      "date": "2026-12-16T16:00:35+00:00",
-      "source": "Google DeepMind"
     },
     {
       "title": "Hugging Face Memo Series",
@@ -303,56 +282,18 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "desc": "",
-      "date": "2026-12-15T18:01:30+00:00",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "desc": "",
-      "date": "2026-12-15T17:53:30+00:00",
-      "source": "Google DeepMind"
-    },
-    {
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
       "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
       "desc": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blo",
       "date": "2026-12-15T16:00:00+00:00",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "Gemini Decision 2: A frontier decision model",
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "desc": "",
-      "date": "2026-12-15T09:55:26+00:00",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "desc": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "date": "2026-12-11T14:59:34+00:00",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "desc": "",
-      "date": "2026-12-10T17:06:40+00:00",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "desc": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "date": "2026-12-10T13:59:25+00:00",
-      "source": "Google DeepMind"
     }
   ],
   "sources_failed": [
+    {
+      "source": "Google DeepMind",
+      "error": "not well-formed (invalid token): line 1, column 0"
+    },
     {
       "source": "Microsoft AI",
       "error": "HTTP Error 410: Gone"
